@@ -1,0 +1,18 @@
+ [Login] Entering mobile number: 12344422222
+  Modal is visible.
+  Mobile number entered.
+  Clicked Continue button.
+ [AccountSelection] Selecting account type: Personal Account
+  Normalized account type: personal
+  Selected personal account.
+  Closed personal account modal.
+ [CitySelection] Selecting From city: New Delhi, India DEL Indira
+  From city selected: New Delhi, India DEL Indira
+ [CitySelection] Selecting To city: Pune, India PNQ Pune Airport
+  To city selected: Pune, India PNQ Pune Airport
+ [DateSelection] Selecting departure date: Thu Nov 13 (1 days from today)
+  Departure date selected.
+ [DateSelection] Selecting return date: Fri Nov 14 (2 days from today)
+  Return date selected.
+ [FareSelection] Selecting fare type: Senior Citizen
+  Fare type selected: Senior Citizen

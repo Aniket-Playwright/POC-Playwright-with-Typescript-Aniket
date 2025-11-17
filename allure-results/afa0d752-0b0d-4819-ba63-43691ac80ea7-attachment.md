@@ -1,0 +1,1245 @@
+# Page snapshot
+
+```yaml
+- generic [ref=e3]:
+  - generic [ref=e7]:
+    - generic [ref=e9]:
+      - link "Flipkart" [ref=e10] [cursor=pointer]:
+        - /url: /
+        - img "Flipkart" [ref=e11]
+      - link "Explore Plus" [ref=e12] [cursor=pointer]:
+        - /url: /plus
+        - text: Explore Plus
+        - img [ref=e13]
+    - generic [ref=e16]:
+      - textbox "Search for products, brands and more" [ref=e18]: iPhone 15
+      - button [ref=e19] [cursor=pointer]:
+        - img [ref=e20]
+    - link "Login" [ref=e28] [cursor=pointer]:
+      - /url: /account/login?ret=/search%3Fq%3DiPhone%252015%26otracker%3Dsearch%26otracker1%3Dsearch%26marketplace%3DFLIPKART%26as-show%3Doff%26as%3Doff
+    - link "Become a Seller" [ref=e30] [cursor=pointer]:
+      - /url: https://seller.flipkart.com/sell-online/?utm_source=fkwebsite&utm_medium=websitedirect
+      - generic [ref=e31]: Become a Seller
+    - generic [ref=e33] [cursor=pointer]:
+      - generic [ref=e36]: More
+      - img [ref=e37]
+    - link "Cart" [ref=e42] [cursor=pointer]:
+      - /url: /viewcart?exploreMode=true&preference=FLIPKART
+      - img [ref=e43]
+      - generic [ref=e45]: Cart
+  - generic [ref=e50]:
+    - generic [ref=e51] [cursor=pointer]:
+      - text: Electronics
+      - img [ref=e52]
+    - generic [ref=e54] [cursor=pointer]:
+      - text: TVs & Appliances
+      - img [ref=e55]
+    - generic [ref=e57] [cursor=pointer]:
+      - text: Men
+      - img [ref=e58]
+    - generic [ref=e60] [cursor=pointer]:
+      - text: Women
+      - img [ref=e61]
+    - generic [ref=e63] [cursor=pointer]:
+      - text: Baby & Kids
+      - img [ref=e64]
+    - generic [ref=e66] [cursor=pointer]:
+      - text: Home & Furniture
+      - img [ref=e67]
+    - generic [ref=e69] [cursor=pointer]:
+      - text: Sports, Books & More
+      - img [ref=e70]
+    - link "Flights" [ref=e72] [cursor=pointer]:
+      - /url: /travel/flights?otracker=nmenu_Flights
+    - link "Offer Zone" [ref=e73] [cursor=pointer]:
+      - /url: /offers-list/top-deals?screen=dynamic&pk=themeViews%3DDT-OMU-A2%3ADT-OMU~widgetType%3DdealCard~contentType%3Dneo&otracker=nmenu_offer-zone
+  - generic [ref=e74]:
+    - generic [ref=e75]:
+      - generic [ref=e77]:
+        - generic [ref=e79]:
+          - generic [ref=e82]: Filters
+          - generic [ref=e84]:
+            - generic [ref=e85]: CATEGORIES
+            - generic [ref=e87]:
+              - img [ref=e89] [cursor=pointer]
+              - link "Mobiles & Accessories" [ref=e91] [cursor=pointer]:
+                - /url: /mobiles-accessories/pr?sid=tyy&q=iPhone+15&otracker=categorytree
+            - generic [ref=e93]:
+              - img [ref=e95] [cursor=pointer]
+              - link "Mobiles" [ref=e97] [cursor=pointer]:
+                - /url: /mobiles/pr?sid=tyy,4io&q=iPhone+15&otracker=categorytree
+          - generic [ref=e98]:
+            - generic [ref=e100]: Price
+            - generic [ref=e116]:
+              - generic [ref=e117]: .
+              - generic [ref=e118]: .
+              - generic [ref=e119]: .
+              - generic [ref=e120]: .
+              - generic [ref=e121]: .
+              - generic: .
+            - generic [ref=e122]:
+              - combobox [ref=e124]:
+                - option "Min" [selected]
+                - option "₹10000"
+                - option "₹15000"
+                - option "₹20000"
+                - option "₹30000"
+              - generic [ref=e125]: to
+              - combobox [ref=e127]:
+                - option "₹10000"
+                - option "₹15000"
+                - option "₹20000"
+                - option "₹30000"
+                - option "₹30000+" [selected]
+          - generic [ref=e128]:
+            - generic [ref=e129] [cursor=pointer]:
+              - generic [ref=e130]: Brand
+              - img [ref=e131]
+            - generic [ref=e133]:
+              - generic [ref=e134]:
+                - generic "Apple" [ref=e135] [cursor=pointer]:
+                  - generic [ref=e139]: Apple
+                - generic "Infinix" [ref=e140] [cursor=pointer]:
+                  - generic [ref=e144]: Infinix
+                - generic "POCO" [ref=e145] [cursor=pointer]:
+                  - generic [ref=e149]: POCO
+                - generic "IAIR" [ref=e150] [cursor=pointer]:
+                  - generic [ref=e154]: IAIR
+                - generic "ASUS" [ref=e155] [cursor=pointer]:
+                  - generic [ref=e159]: ASUS
+                - generic "HTC" [ref=e160] [cursor=pointer]:
+                  - generic [ref=e164]: HTC
+              - generic [ref=e165] [cursor=pointer]: 15 MORE
+          - generic [ref=e166]:
+            - img [ref=e171] [cursor=pointer]
+            - generic [ref=e173] [cursor=pointer]: "?"
+          - generic [ref=e175] [cursor=pointer]:
+            - generic [ref=e176]: Customer Ratings
+            - img [ref=e177]
+          - generic [ref=e180] [cursor=pointer]:
+            - generic [ref=e181]: GST Invoice Available
+            - img [ref=e182]
+          - generic [ref=e184]:
+            - generic [ref=e185] [cursor=pointer]:
+              - generic [ref=e186]: RAM
+              - img [ref=e187]
+            - generic [ref=e190]:
+              - generic "3 GB" [ref=e191] [cursor=pointer]:
+                - generic [ref=e195]: 3 GB
+              - generic "2 GB" [ref=e196] [cursor=pointer]:
+                - generic [ref=e200]: 2 GB
+              - generic "1GB and Below" [ref=e201] [cursor=pointer]:
+                - generic [ref=e205]: 1GB and Below
+              - generic "6 GB Above" [ref=e206] [cursor=pointer]:
+                - generic [ref=e210]: 6 GB Above
+              - generic "6 GB" [ref=e211] [cursor=pointer]:
+                - generic [ref=e215]: 6 GB
+          - generic [ref=e217] [cursor=pointer]:
+            - generic [ref=e218]: Internal Storage
+            - img [ref=e219]
+          - generic [ref=e222] [cursor=pointer]:
+            - generic [ref=e223]: Battery Capacity
+            - img [ref=e224]
+          - generic [ref=e227] [cursor=pointer]:
+            - generic [ref=e228]: Screen Size
+            - img [ref=e229]
+          - generic [ref=e232] [cursor=pointer]:
+            - generic [ref=e233]: Primary Camera
+            - img [ref=e234]
+          - generic [ref=e237] [cursor=pointer]:
+            - generic [ref=e238]: Secondary Camera
+            - img [ref=e239]
+          - generic [ref=e242] [cursor=pointer]:
+            - generic [ref=e243]: Processor Brand
+            - img [ref=e244]
+          - generic [ref=e247] [cursor=pointer]:
+            - generic [ref=e248]: Speciality
+            - img [ref=e249]
+          - generic [ref=e252] [cursor=pointer]:
+            - generic [ref=e253]: Resolution Type
+            - img [ref=e254]
+          - generic [ref=e257] [cursor=pointer]:
+            - generic [ref=e258]: Operating System
+            - img [ref=e259]
+          - generic [ref=e262] [cursor=pointer]:
+            - generic [ref=e263]: Network Type
+            - img [ref=e264]
+          - generic [ref=e267] [cursor=pointer]:
+            - generic [ref=e268]: Sim Type
+            - img [ref=e269]
+          - generic [ref=e271]:
+            - generic [ref=e272] [cursor=pointer]:
+              - generic [ref=e273]: Offers
+              - img [ref=e274]
+            - generic [ref=e277]:
+              - generic "Special Price" [ref=e278] [cursor=pointer]:
+                - generic [ref=e282]: Special Price
+              - generic "Buy More, Save More" [ref=e283] [cursor=pointer]:
+                - generic [ref=e287]: Buy More, Save More
+              - generic "No Cost EMI" [ref=e288] [cursor=pointer]:
+                - generic [ref=e292]: No Cost EMI
+          - generic [ref=e294] [cursor=pointer]:
+            - generic [ref=e295]: Features
+            - img [ref=e296]
+          - generic [ref=e299] [cursor=pointer]:
+            - generic [ref=e300]: Type
+            - img [ref=e301]
+          - generic [ref=e304] [cursor=pointer]:
+            - generic [ref=e305]: Number of Cores
+            - img [ref=e306]
+          - generic [ref=e309] [cursor=pointer]:
+            - generic [ref=e310]: Availability
+            - img [ref=e311]
+          - generic [ref=e313]:
+            - generic [ref=e314] [cursor=pointer]:
+              - generic [ref=e315]: Discount
+              - img [ref=e316]
+            - generic [ref=e319]:
+              - generic "50% or more" [ref=e320] [cursor=pointer]:
+                - generic [ref=e324]: 50% or more
+              - generic "40% or more" [ref=e325] [cursor=pointer]:
+                - generic [ref=e329]: 40% or more
+              - generic "30% or more" [ref=e330] [cursor=pointer]:
+                - generic [ref=e334]: 30% or more
+              - generic "20% or more" [ref=e335] [cursor=pointer]:
+                - generic [ref=e339]: 20% or more
+              - generic "10% or more" [ref=e340] [cursor=pointer]:
+                - generic [ref=e344]: 10% or more
+          - generic [ref=e346] [cursor=pointer]:
+            - generic [ref=e347]: Operating System Version Name
+            - img [ref=e348]
+          - generic [ref=e351] [cursor=pointer]:
+            - generic [ref=e352]: Clock Speed
+            - img [ref=e353]
+        - link "Need help? Help me decide Buying Guide" [ref=e356] [cursor=pointer]:
+          - /url: /buying-guide/mobiles?sid=tyy,4io&otracker=bg_from_browse_lhs
+          - generic [ref=e357]: Need help?
+          - generic [ref=e358]:
+            - text: Help me decide
+            - img [ref=e359]
+          - img "Buying Guide" [ref=e361]
+      - generic [ref=e362]:
+        - generic [ref=e365]:
+          - generic [ref=e366]:
+            - generic [ref=e367]:
+              - link "Home" [ref=e368] [cursor=pointer]:
+                - /url: /
+              - img [ref=e369]
+            - generic [ref=e371]:
+              - link "Mobiles & Accessories" [ref=e372] [cursor=pointer]:
+                - /url: /mobiles-accessories/pr?sid=tyy&marketplace=FLIPKART
+              - img [ref=e373]
+            - link "Mobiles" [ref=e376] [cursor=pointer]:
+              - /url: /mobiles/pr?sid=tyy,4io&marketplace=FLIPKART
+          - generic [ref=e377]: Showing 1 – 24 of 662 results for "iPhone 15"
+          - generic [ref=e378]:
+            - generic [ref=e379]: Sort By
+            - generic [ref=e380]: Relevance
+            - generic [ref=e381] [cursor=pointer]: Popularity
+            - generic [ref=e382] [cursor=pointer]: Price -- Low to High
+            - generic [ref=e383] [cursor=pointer]: Price -- High to Low
+            - generic [ref=e384] [cursor=pointer]: Newest First
+        - link "Apple iPhone 15 (Blue, 128 GB) Currently unavailable Add to Compare Apple iPhone 15 (Blue, 128 GB) 4.6 2,69,391 Ratings & 9,459 Reviews • 128 GB ROM • 15.49 cm (6.1 inch) Super Retina XDR Display • 48MP + 12MP | 12MP Front Camera • A16 Bionic Chip, 6 Core Processor Processor • 1 year warranty for phone and 1 year warranty for in Box Accessories. ₹59,900 Upto ₹41,400 Off on Exchange Bank Offer" [ref=e389] [cursor=pointer]:
+          - /url: /apple-iphone-15-blue-128-gb/p/itmbf14ef54f645d?pid=MOBGTAGPAQNVFZZY&lid=LSTMOBGTAGPAQNVFZZYCQQXYH&marketplace=FLIPKART&q=iPhone+15&store=tyy%2F4io&srno=s_1_1&otracker=search&otracker1=search&fm=organic&iid=a9cf5df0-652f-4212-a19c-a5e1b494b40b.MOBGTAGPAQNVFZZY.SEARCH&ppt=None&ppn=None&ssid=v2m7dm208w0000001763013048773&qH=ea61cd3ec4cf3451
+          - generic [ref=e390]:
+            - generic [ref=e391]:
+              - img "Apple iPhone 15 (Blue, 128 GB)" [ref=e394]
+              - generic: Currently unavailable
+            - generic [ref=e400]: Add to Compare
+            - img [ref=e403]
+          - generic [ref=e405]:
+            - generic [ref=e406]:
+              - generic [ref=e407]: Apple iPhone 15 (Blue, 128 GB)
+              - generic [ref=e408]:
+                - generic [ref=e410]:
+                  - text: "4.6"
+                  - img [ref=e411]
+                - generic [ref=e413]: 2,69,391 Ratings & 9,459 Reviews
+              - list [ref=e415]:
+                - listitem [ref=e416]: • 128 GB ROM
+                - listitem [ref=e417]: • 15.49 cm (6.1 inch) Super Retina XDR Display
+                - listitem [ref=e418]: • 48MP + 12MP | 12MP Front Camera
+                - listitem [ref=e419]: • A16 Bionic Chip, 6 Core Processor Processor
+                - listitem [ref=e420]: • 1 year warranty for phone and 1 year warranty for in Box Accessories.
+            - generic [ref=e421]:
+              - generic [ref=e424]: ₹59,900
+              - img [ref=e426]
+              - generic [ref=e428]:
+                - generic [ref=e429]: Upto
+                - generic [ref=e430]: ₹41,400
+                - generic [ref=e431]: Off on Exchange
+              - generic [ref=e434]: Bank Offer
+        - link "Apple iPhone 15 (Blue, 256 GB) Currently unavailable Add to Compare Apple iPhone 15 (Blue, 256 GB) 4.6 2,69,391 Ratings & 9,459 Reviews • 256 GB ROM • 15.49 cm (6.1 inch) Super Retina XDR Display • 48MP + 12MP | 12MP Front Camera • A16 Bionic Chip, 6 Core Processor Processor • 1 year warranty for phone and 1 year warranty for in Box Accessories. ₹69,900 Upto ₹47,300 Off on Exchange Bank Offer" [ref=e439] [cursor=pointer]:
+          - /url: /apple-iphone-15-blue-256-gb/p/itm986f66c53cae4?pid=MOBGTAGPNEZZY2YR&lid=LSTMOBGTAGPNEZZY2YRARFMDX&marketplace=FLIPKART&q=iPhone+15&store=tyy%2F4io&srno=s_1_2&otracker=search&otracker1=search&fm=organic&iid=a9cf5df0-652f-4212-a19c-a5e1b494b40b.MOBGTAGPNEZZY2YR.SEARCH&ppt=None&ppn=None&ssid=v2m7dm208w0000001763013048773&qH=ea61cd3ec4cf3451
+          - generic [ref=e440]:
+            - generic [ref=e441]:
+              - img "Apple iPhone 15 (Blue, 256 GB)" [ref=e444]
+              - generic: Currently unavailable
+            - generic [ref=e450]: Add to Compare
+            - img [ref=e453]
+          - generic [ref=e455]:
+            - generic [ref=e456]:
+              - generic [ref=e457]: Apple iPhone 15 (Blue, 256 GB)
+              - generic [ref=e458]:
+                - generic [ref=e460]:
+                  - text: "4.6"
+                  - img [ref=e461]
+                - generic [ref=e463]: 2,69,391 Ratings & 9,459 Reviews
+              - list [ref=e465]:
+                - listitem [ref=e466]: • 256 GB ROM
+                - listitem [ref=e467]: • 15.49 cm (6.1 inch) Super Retina XDR Display
+                - listitem [ref=e468]: • 48MP + 12MP | 12MP Front Camera
+                - listitem [ref=e469]: • A16 Bionic Chip, 6 Core Processor Processor
+                - listitem [ref=e470]: • 1 year warranty for phone and 1 year warranty for in Box Accessories.
+            - generic [ref=e471]:
+              - generic [ref=e474]: ₹69,900
+              - img [ref=e476]
+              - generic [ref=e478]:
+                - generic [ref=e479]: Upto
+                - generic [ref=e480]: ₹47,300
+                - generic [ref=e481]: Off on Exchange
+              - generic [ref=e484]: Bank Offer
+        - link "Apple iPhone 15 (Black, 256 GB) Add to Compare Apple iPhone 15 (Black, 256 GB) 4.6 2,69,391 Ratings & 9,459 Reviews • 256 GB ROM • 15.49 cm (6.1 inch) Super Retina XDR Display • 48MP + 12MP | 12MP Front Camera • A16 Bionic Chip, 6 Core Processor Processor • 1 year warranty for phone and 1 year warranty for in Box Accessories. ₹69,900 Only 1 left Upto ₹47,300 Off on Exchange" [ref=e489] [cursor=pointer]:
+          - /url: /apple-iphone-15-black-256-gb/p/itm6f0727e3e3b52?pid=MOBGTAGPSMHFKHT5&lid=LSTMOBGTAGPSMHFKHT5QSQH4U&marketplace=FLIPKART&q=iPhone+15&store=tyy%2F4io&srno=s_1_3&otracker=search&otracker1=search&fm=organic&iid=a9cf5df0-652f-4212-a19c-a5e1b494b40b.MOBGTAGPSMHFKHT5.SEARCH&ppt=None&ppn=None&ssid=v2m7dm208w0000001763013048773&qH=ea61cd3ec4cf3451
+          - generic [ref=e490]:
+            - img "Apple iPhone 15 (Black, 256 GB)" [ref=e494]
+            - generic [ref=e500]: Add to Compare
+            - img [ref=e503]
+          - generic [ref=e505]:
+            - generic [ref=e506]:
+              - generic [ref=e507]: Apple iPhone 15 (Black, 256 GB)
+              - generic [ref=e508]:
+                - generic [ref=e510]:
+                  - text: "4.6"
+                  - img [ref=e511]
+                - generic [ref=e513]: 2,69,391 Ratings & 9,459 Reviews
+              - list [ref=e515]:
+                - listitem [ref=e516]: • 256 GB ROM
+                - listitem [ref=e517]: • 15.49 cm (6.1 inch) Super Retina XDR Display
+                - listitem [ref=e518]: • 48MP + 12MP | 12MP Front Camera
+                - listitem [ref=e519]: • A16 Bionic Chip, 6 Core Processor Processor
+                - listitem [ref=e520]: • 1 year warranty for phone and 1 year warranty for in Box Accessories.
+            - generic [ref=e521]:
+              - generic [ref=e524]: ₹69,900
+              - img [ref=e526]
+              - generic [ref=e529]: Only 1 left
+              - generic [ref=e531]:
+                - generic [ref=e532]: Upto
+                - generic [ref=e533]: ₹47,300
+                - generic [ref=e534]: Off on Exchange
+        - link "Apple iPhone 15 (Black, 128 GB) Add to Compare Apple iPhone 15 (Black, 128 GB) 4.6 2,69,391 Ratings & 9,459 Reviews • 128 GB ROM • 15.49 cm (6.1 inch) Super Retina XDR Display • 48MP + 12MP | 12MP Front Camera • A16 Bionic Chip, 6 Core Processor Processor • 1 year warranty for phone and 1 year warranty for in Box Accessories. ₹59,900 Only 2 left Upto ₹41,400 Off on Exchange" [ref=e539] [cursor=pointer]:
+          - /url: /apple-iphone-15-black-128-gb/p/itm6ac6485515ae4?pid=MOBGTAGPTB3VS24W&lid=LSTMOBGTAGPTB3VS24WCTBCFM&marketplace=FLIPKART&q=iPhone+15&store=tyy%2F4io&srno=s_1_4&otracker=search&otracker1=search&fm=organic&iid=a9cf5df0-652f-4212-a19c-a5e1b494b40b.MOBGTAGPTB3VS24W.SEARCH&ppt=None&ppn=None&ssid=v2m7dm208w0000001763013048773&qH=ea61cd3ec4cf3451
+          - generic [ref=e540]:
+            - img "Apple iPhone 15 (Black, 128 GB)" [ref=e544]
+            - generic [ref=e550]: Add to Compare
+            - img [ref=e553]
+          - generic [ref=e555]:
+            - generic [ref=e556]:
+              - generic [ref=e557]: Apple iPhone 15 (Black, 128 GB)
+              - generic [ref=e558]:
+                - generic [ref=e560]:
+                  - text: "4.6"
+                  - img [ref=e561]
+                - generic [ref=e563]: 2,69,391 Ratings & 9,459 Reviews
+              - list [ref=e565]:
+                - listitem [ref=e566]: • 128 GB ROM
+                - listitem [ref=e567]: • 15.49 cm (6.1 inch) Super Retina XDR Display
+                - listitem [ref=e568]: • 48MP + 12MP | 12MP Front Camera
+                - listitem [ref=e569]: • A16 Bionic Chip, 6 Core Processor Processor
+                - listitem [ref=e570]: • 1 year warranty for phone and 1 year warranty for in Box Accessories.
+            - generic [ref=e571]:
+              - generic [ref=e574]: ₹59,900
+              - img [ref=e576]
+              - generic [ref=e579]: Only 2 left
+              - generic [ref=e581]:
+                - generic [ref=e582]: Upto
+                - generic [ref=e583]: ₹41,400
+                - generic [ref=e584]: Off on Exchange
+        - link "Apple iPhone 15 (Green, 128 GB) Add to Compare Apple iPhone 15 (Green, 128 GB) 4.6 2,69,391 Ratings & 9,459 Reviews • 128 GB ROM • 15.49 cm (6.1 inch) Super Retina XDR Display • 48MP + 12MP | 12MP Front Camera • A16 Bionic Chip, 6 Core Processor Processor • 1 year warranty for phone and 1 year warranty for in Box Accessories. ₹59,900 Only 3 left Upto ₹41,400 Off on Exchange" [ref=e589] [cursor=pointer]:
+          - /url: /apple-iphone-15-green-128-gb/p/itm235cd318bde73?pid=MOBGTAGPYYWZRUJX&lid=LSTMOBGTAGPYYWZRUJX8CTXDU&marketplace=FLIPKART&q=iPhone+15&store=tyy%2F4io&srno=s_1_5&otracker=search&otracker1=search&fm=organic&iid=a9cf5df0-652f-4212-a19c-a5e1b494b40b.MOBGTAGPYYWZRUJX.SEARCH&ppt=None&ppn=None&ssid=v2m7dm208w0000001763013048773&qH=ea61cd3ec4cf3451
+          - generic [ref=e590]:
+            - img "Apple iPhone 15 (Green, 128 GB)" [ref=e594]
+            - generic [ref=e600]: Add to Compare
+            - img [ref=e603]
+          - generic [ref=e605]:
+            - generic [ref=e606]:
+              - generic [ref=e607]: Apple iPhone 15 (Green, 128 GB)
+              - generic [ref=e608]:
+                - generic [ref=e610]:
+                  - text: "4.6"
+                  - img [ref=e611]
+                - generic [ref=e613]: 2,69,391 Ratings & 9,459 Reviews
+              - list [ref=e615]:
+                - listitem [ref=e616]: • 128 GB ROM
+                - listitem [ref=e617]: • 15.49 cm (6.1 inch) Super Retina XDR Display
+                - listitem [ref=e618]: • 48MP + 12MP | 12MP Front Camera
+                - listitem [ref=e619]: • A16 Bionic Chip, 6 Core Processor Processor
+                - listitem [ref=e620]: • 1 year warranty for phone and 1 year warranty for in Box Accessories.
+            - generic [ref=e621]:
+              - generic [ref=e624]: ₹59,900
+              - img [ref=e626]
+              - generic [ref=e629]: Only 3 left
+              - generic [ref=e631]:
+                - generic [ref=e632]: Upto
+                - generic [ref=e633]: ₹41,400
+                - generic [ref=e634]: Off on Exchange
+        - link "Apple iPhone 15 (Pink, 128 GB) Add to Compare Apple iPhone 15 (Pink, 128 GB) 4.6 2,69,391 Ratings & 9,459 Reviews • 128 GB ROM • 15.49 cm (6.1 inch) Super Retina XDR Display • 48MP + 12MP | 12MP Front Camera • A16 Bionic Chip, 6 Core Processor Processor • 1 year warranty for phone and 1 year warranty for in Box Accessories. ₹59,900 Only 2 left Upto ₹41,400 Off on Exchange" [ref=e639] [cursor=pointer]:
+          - /url: /apple-iphone-15-pink-128-gb/p/itm7579ed94ca647?pid=MOBGTAGPNMZA5PU5&lid=LSTMOBGTAGPNMZA5PU5AVZNIR&marketplace=FLIPKART&q=iPhone+15&store=tyy%2F4io&srno=s_1_6&otracker=search&otracker1=search&fm=organic&iid=a9cf5df0-652f-4212-a19c-a5e1b494b40b.MOBGTAGPNMZA5PU5.SEARCH&ppt=None&ppn=None&ssid=v2m7dm208w0000001763013048773&qH=ea61cd3ec4cf3451
+          - generic [ref=e640]:
+            - img "Apple iPhone 15 (Pink, 128 GB)" [ref=e644]
+            - generic [ref=e650]: Add to Compare
+            - img [ref=e653]
+          - generic [ref=e655]:
+            - generic [ref=e656]:
+              - generic [ref=e657]: Apple iPhone 15 (Pink, 128 GB)
+              - generic [ref=e658]:
+                - generic [ref=e660]:
+                  - text: "4.6"
+                  - img [ref=e661]
+                - generic [ref=e663]: 2,69,391 Ratings & 9,459 Reviews
+              - list [ref=e665]:
+                - listitem [ref=e666]: • 128 GB ROM
+                - listitem [ref=e667]: • 15.49 cm (6.1 inch) Super Retina XDR Display
+                - listitem [ref=e668]: • 48MP + 12MP | 12MP Front Camera
+                - listitem [ref=e669]: • A16 Bionic Chip, 6 Core Processor Processor
+                - listitem [ref=e670]: • 1 year warranty for phone and 1 year warranty for in Box Accessories.
+            - generic [ref=e671]:
+              - generic [ref=e674]: ₹59,900
+              - img [ref=e676]
+              - generic [ref=e679]: Only 2 left
+              - generic [ref=e681]:
+                - generic [ref=e682]: Upto
+                - generic [ref=e683]: ₹41,400
+                - generic [ref=e684]: Off on Exchange
+        - link "Apple iPhone 15 (Yellow, 128 GB) Currently unavailable Add to Compare Apple iPhone 15 (Yellow, 128 GB) 4.6 2,69,391 Ratings & 9,459 Reviews • 128 GB ROM • 15.49 cm (6.1 inch) Super Retina XDR Display • 48MP + 12MP | 12MP Front Camera • A16 Bionic Chip, 6 Core Processor Processor • 1 year warranty for phone and 1 year warranty for in Box Accessories. ₹59,900 Upto ₹41,400 Off on Exchange Bank Offer" [ref=e689] [cursor=pointer]:
+          - /url: /apple-iphone-15-yellow-128-gb/p/itm825e4ad0b80ca?pid=MOBGTAGPDTKHHHZU&lid=LSTMOBGTAGPDTKHHHZUTQZRMS&marketplace=FLIPKART&q=iPhone+15&store=tyy%2F4io&srno=s_1_7&otracker=search&otracker1=search&fm=organic&iid=a9cf5df0-652f-4212-a19c-a5e1b494b40b.MOBGTAGPDTKHHHZU.SEARCH&ppt=None&ppn=None&ssid=v2m7dm208w0000001763013048773&qH=ea61cd3ec4cf3451
+          - generic [ref=e690]:
+            - generic [ref=e691]:
+              - img "Apple iPhone 15 (Yellow, 128 GB)" [ref=e694]
+              - generic: Currently unavailable
+            - generic [ref=e700]: Add to Compare
+            - img [ref=e703]
+          - generic [ref=e705]:
+            - generic [ref=e706]:
+              - generic [ref=e707]: Apple iPhone 15 (Yellow, 128 GB)
+              - generic [ref=e708]:
+                - generic [ref=e710]:
+                  - text: "4.6"
+                  - img [ref=e711]
+                - generic [ref=e713]: 2,69,391 Ratings & 9,459 Reviews
+              - list [ref=e715]:
+                - listitem [ref=e716]: • 128 GB ROM
+                - listitem [ref=e717]: • 15.49 cm (6.1 inch) Super Retina XDR Display
+                - listitem [ref=e718]: • 48MP + 12MP | 12MP Front Camera
+                - listitem [ref=e719]: • A16 Bionic Chip, 6 Core Processor Processor
+                - listitem [ref=e720]: • 1 year warranty for phone and 1 year warranty for in Box Accessories.
+            - generic [ref=e721]:
+              - generic [ref=e724]: ₹59,900
+              - img [ref=e726]
+              - generic [ref=e728]:
+                - generic [ref=e729]: Upto
+                - generic [ref=e730]: ₹41,400
+                - generic [ref=e731]: Off on Exchange
+              - generic [ref=e734]: Bank Offer
+        - link "Apple iPhone 15 (Pink, 256 GB) Currently unavailable Add to Compare Apple iPhone 15 (Pink, 256 GB) 4.6 2,69,391 Ratings & 9,459 Reviews • 256 GB ROM • 15.49 cm (6.1 inch) Super Retina XDR Display • 48MP + 12MP | 12MP Front Camera • A16 Bionic Chip, 6 Core Processor Processor • 1 year warranty for phone and 1 year warranty for in Box Accessories. ₹69,900 Upto ₹47,300 Off on Exchange Bank Offer" [ref=e739] [cursor=pointer]:
+          - /url: /apple-iphone-15-pink-256-gb/p/itmd205d11e1959e?pid=MOBGTAGPFDXBQ9BH&lid=LSTMOBGTAGPFDXBQ9BHQXXTMI&marketplace=FLIPKART&q=iPhone+15&store=tyy%2F4io&srno=s_1_8&otracker=search&otracker1=search&fm=organic&iid=a9cf5df0-652f-4212-a19c-a5e1b494b40b.MOBGTAGPFDXBQ9BH.SEARCH&ppt=None&ppn=None&ssid=v2m7dm208w0000001763013048773&qH=ea61cd3ec4cf3451
+          - generic [ref=e740]:
+            - generic [ref=e741]:
+              - img "Apple iPhone 15 (Pink, 256 GB)" [ref=e744]
+              - generic: Currently unavailable
+            - generic [ref=e750]: Add to Compare
+            - img [ref=e753]
+          - generic [ref=e755]:
+            - generic [ref=e756]:
+              - generic [ref=e757]: Apple iPhone 15 (Pink, 256 GB)
+              - generic [ref=e758]:
+                - generic [ref=e760]:
+                  - text: "4.6"
+                  - img [ref=e761]
+                - generic [ref=e763]: 2,69,391 Ratings & 9,459 Reviews
+              - list [ref=e765]:
+                - listitem [ref=e766]: • 256 GB ROM
+                - listitem [ref=e767]: • 15.49 cm (6.1 inch) Super Retina XDR Display
+                - listitem [ref=e768]: • 48MP + 12MP | 12MP Front Camera
+                - listitem [ref=e769]: • A16 Bionic Chip, 6 Core Processor Processor
+                - listitem [ref=e770]: • 1 year warranty for phone and 1 year warranty for in Box Accessories.
+            - generic [ref=e771]:
+              - generic [ref=e774]: ₹69,900
+              - img [ref=e776]
+              - generic [ref=e778]:
+                - generic [ref=e779]: Upto
+                - generic [ref=e780]: ₹47,300
+                - generic [ref=e781]: Off on Exchange
+              - generic [ref=e784]: Bank Offer
+        - link "Apple iPhone 15 (Black, 512 GB) Currently unavailable Add to Compare Apple iPhone 15 (Black, 512 GB) 4.6 2,69,391 Ratings & 9,459 Reviews • 512 GB ROM • 15.49 cm (6.1 inch) Super Retina XDR Display • 48MP + 12MP | 12MP Front Camera • A16 Bionic Chip, 6 Core Processor Processor • 1 year warranty for phone and 1 year warranty for in Box Accessories. ₹89,900 Upto ₹47,300 Off on Exchange Bank Offer" [ref=e789] [cursor=pointer]:
+          - /url: /apple-iphone-15-black-512-gb/p/itm232a6b488abe2?pid=MOBGTAGPEXNGM7BM&lid=LSTMOBGTAGPEXNGM7BMOE3LR2&marketplace=FLIPKART&q=iPhone+15&store=tyy%2F4io&srno=s_1_9&otracker=search&otracker1=search&fm=organic&iid=a9cf5df0-652f-4212-a19c-a5e1b494b40b.MOBGTAGPEXNGM7BM.SEARCH&ppt=None&ppn=None&ssid=v2m7dm208w0000001763013048773&qH=ea61cd3ec4cf3451
+          - generic [ref=e790]:
+            - generic [ref=e791]:
+              - img "Apple iPhone 15 (Black, 512 GB)" [ref=e794]
+              - generic: Currently unavailable
+            - generic [ref=e800]: Add to Compare
+            - img [ref=e803]
+          - generic [ref=e805]:
+            - generic [ref=e806]:
+              - generic [ref=e807]: Apple iPhone 15 (Black, 512 GB)
+              - generic [ref=e808]:
+                - generic [ref=e810]:
+                  - text: "4.6"
+                  - img [ref=e811]
+                - generic [ref=e813]: 2,69,391 Ratings & 9,459 Reviews
+              - list [ref=e815]:
+                - listitem [ref=e816]: • 512 GB ROM
+                - listitem [ref=e817]: • 15.49 cm (6.1 inch) Super Retina XDR Display
+                - listitem [ref=e818]: • 48MP + 12MP | 12MP Front Camera
+                - listitem [ref=e819]: • A16 Bionic Chip, 6 Core Processor Processor
+                - listitem [ref=e820]: • 1 year warranty for phone and 1 year warranty for in Box Accessories.
+            - generic [ref=e821]:
+              - generic [ref=e824]: ₹89,900
+              - img [ref=e826]
+              - generic [ref=e828]:
+                - generic [ref=e829]: Upto
+                - generic [ref=e830]: ₹47,300
+                - generic [ref=e831]: Off on Exchange
+              - generic [ref=e834]: Bank Offer
+        - link "Apple iPhone 15 (Blue, 512 GB) Currently unavailable Add to Compare Apple iPhone 15 (Blue, 512 GB) 4.6 2,69,391 Ratings & 9,459 Reviews • 512 GB ROM • 15.49 cm (6.1 inch) Super Retina XDR Display • 48MP + 12MP | 12MP Front Camera • A16 Bionic Chip, 6 Core Processor Processor • 1 year warranty for phone and 1 year warranty for in Box Accessories. ₹89,900 Upto ₹47,300 Off on Exchange Bank Offer" [ref=e839] [cursor=pointer]:
+          - /url: /apple-iphone-15-blue-512-gb/p/itmbd86e796dea27?pid=MOBGTAGPQMKPVK7Q&lid=LSTMOBGTAGPQMKPVK7QVLLTUB&marketplace=FLIPKART&q=iPhone+15&store=tyy%2F4io&srno=s_1_10&otracker=search&otracker1=search&fm=organic&iid=a9cf5df0-652f-4212-a19c-a5e1b494b40b.MOBGTAGPQMKPVK7Q.SEARCH&ppt=None&ppn=None&ssid=v2m7dm208w0000001763013048773&qH=ea61cd3ec4cf3451
+          - generic [ref=e840]:
+            - generic [ref=e841]:
+              - img "Apple iPhone 15 (Blue, 512 GB)" [ref=e844]
+              - generic: Currently unavailable
+            - generic [ref=e850]: Add to Compare
+            - img [ref=e853]
+          - generic [ref=e855]:
+            - generic [ref=e856]:
+              - generic [ref=e857]: Apple iPhone 15 (Blue, 512 GB)
+              - generic [ref=e858]:
+                - generic [ref=e860]:
+                  - text: "4.6"
+                  - img [ref=e861]
+                - generic [ref=e863]: 2,69,391 Ratings & 9,459 Reviews
+              - list [ref=e865]:
+                - listitem [ref=e866]: • 512 GB ROM
+                - listitem [ref=e867]: • 15.49 cm (6.1 inch) Super Retina XDR Display
+                - listitem [ref=e868]: • 48MP + 12MP | 12MP Front Camera
+                - listitem [ref=e869]: • A16 Bionic Chip, 6 Core Processor Processor
+                - listitem [ref=e870]: • 1 year warranty for phone and 1 year warranty for in Box Accessories.
+            - generic [ref=e871]:
+              - generic [ref=e874]: ₹89,900
+              - img [ref=e876]
+              - generic [ref=e878]:
+                - generic [ref=e879]: Upto
+                - generic [ref=e880]: ₹47,300
+                - generic [ref=e881]: Off on Exchange
+              - generic [ref=e884]: Bank Offer
+        - link "Apple iPhone 15 (Green, 256 GB) Currently unavailable Add to Compare Apple iPhone 15 (Green, 256 GB) 4.6 2,69,391 Ratings & 9,459 Reviews • 256 GB ROM • 15.49 cm (6.1 inch) Super Retina XDR Display • 48MP + 12MP | 12MP Front Camera • A16 Bionic Chip, 6 Core Processor Processor • 1 year warranty for phone and 1 year warranty for in Box Accessories. ₹69,900 Upto ₹47,300 Off on Exchange Bank Offer" [ref=e889] [cursor=pointer]:
+          - /url: /apple-iphone-15-green-256-gb/p/itmc24db2484dee9?pid=MOBGTAGPGF8HJGS7&lid=LSTMOBGTAGPGF8HJGS7UL3IMH&marketplace=FLIPKART&q=iPhone+15&store=tyy%2F4io&srno=s_1_11&otracker=search&otracker1=search&fm=organic&iid=a9cf5df0-652f-4212-a19c-a5e1b494b40b.MOBGTAGPGF8HJGS7.SEARCH&ppt=None&ppn=None&ssid=v2m7dm208w0000001763013048773&qH=ea61cd3ec4cf3451
+          - generic [ref=e890]:
+            - generic [ref=e891]:
+              - img "Apple iPhone 15 (Green, 256 GB)" [ref=e894]
+              - generic: Currently unavailable
+            - generic [ref=e900]: Add to Compare
+            - img [ref=e903]
+          - generic [ref=e905]:
+            - generic [ref=e906]:
+              - generic [ref=e907]: Apple iPhone 15 (Green, 256 GB)
+              - generic [ref=e908]:
+                - generic [ref=e910]:
+                  - text: "4.6"
+                  - img [ref=e911]
+                - generic [ref=e913]: 2,69,391 Ratings & 9,459 Reviews
+              - list [ref=e915]:
+                - listitem [ref=e916]: • 256 GB ROM
+                - listitem [ref=e917]: • 15.49 cm (6.1 inch) Super Retina XDR Display
+                - listitem [ref=e918]: • 48MP + 12MP | 12MP Front Camera
+                - listitem [ref=e919]: • A16 Bionic Chip, 6 Core Processor Processor
+                - listitem [ref=e920]: • 1 year warranty for phone and 1 year warranty for in Box Accessories.
+            - generic [ref=e921]:
+              - generic [ref=e924]: ₹69,900
+              - img [ref=e926]
+              - generic [ref=e928]:
+                - generic [ref=e929]: Upto
+                - generic [ref=e930]: ₹47,300
+                - generic [ref=e931]: Off on Exchange
+              - generic [ref=e934]: Bank Offer
+        - link "Apple iPhone 15 (Green, 512 GB) Currently unavailable Add to Compare Apple iPhone 15 (Green, 512 GB) 4.6 2,69,391 Ratings & 9,459 Reviews • 512 GB ROM • 15.49 cm (6.1 inch) Super Retina XDR Display • 48MP + 12MP | 12MP Front Camera • A16 Bionic Chip, 6 Core Processor Processor • 1 year warranty for phone and 1 year warranty for in Box Accessories. ₹89,900 Upto ₹47,300 Off on Exchange Bank Offer" [ref=e939] [cursor=pointer]:
+          - /url: /apple-iphone-15-green-512-gb/p/itmc31a023efd1a3?pid=MOBGTAGPZVBANCKG&lid=LSTMOBGTAGPZVBANCKGREYV6U&marketplace=FLIPKART&q=iPhone+15&store=tyy%2F4io&srno=s_1_12&otracker=search&otracker1=search&fm=organic&iid=a9cf5df0-652f-4212-a19c-a5e1b494b40b.MOBGTAGPZVBANCKG.SEARCH&ppt=None&ppn=None&ssid=v2m7dm208w0000001763013048773&qH=ea61cd3ec4cf3451
+          - generic [ref=e940]:
+            - generic [ref=e941]:
+              - img "Apple iPhone 15 (Green, 512 GB)" [ref=e944]
+              - generic: Currently unavailable
+            - generic [ref=e950]: Add to Compare
+            - img [ref=e953]
+          - generic [ref=e955]:
+            - generic [ref=e956]:
+              - generic [ref=e957]: Apple iPhone 15 (Green, 512 GB)
+              - generic [ref=e958]:
+                - generic [ref=e960]:
+                  - text: "4.6"
+                  - img [ref=e961]
+                - generic [ref=e963]: 2,69,391 Ratings & 9,459 Reviews
+              - list [ref=e965]:
+                - listitem [ref=e966]: • 512 GB ROM
+                - listitem [ref=e967]: • 15.49 cm (6.1 inch) Super Retina XDR Display
+                - listitem [ref=e968]: • 48MP + 12MP | 12MP Front Camera
+                - listitem [ref=e969]: • A16 Bionic Chip, 6 Core Processor Processor
+                - listitem [ref=e970]: • 1 year warranty for phone and 1 year warranty for in Box Accessories.
+            - generic [ref=e971]:
+              - generic [ref=e974]: ₹89,900
+              - img [ref=e976]
+              - generic [ref=e978]:
+                - generic [ref=e979]: Upto
+                - generic [ref=e980]: ₹47,300
+                - generic [ref=e981]: Off on Exchange
+              - generic [ref=e984]: Bank Offer
+        - link "Apple iPhone 15 (Yellow, 256 GB) Currently unavailable Add to Compare Apple iPhone 15 (Yellow, 256 GB) 4.6 2,69,391 Ratings & 9,459 Reviews • 256 GB ROM • 15.49 cm (6.1 inch) Super Retina XDR Display • 48MP + 12MP | 12MP Front Camera • A16 Bionic Chip, 6 Core Processor Processor • 1 year warranty for phone and 1 year warranty for in Box Accessories. ₹69,900 Upto ₹47,300 Off on Exchange Bank Offer" [ref=e989] [cursor=pointer]:
+          - /url: /apple-iphone-15-yellow-256-gb/p/itm15490cbedb547?pid=MOBGTAGPCNEPMZTB&lid=LSTMOBGTAGPCNEPMZTBY1FTCO&marketplace=FLIPKART&q=iPhone+15&store=tyy%2F4io&srno=s_1_13&otracker=search&otracker1=search&fm=organic&iid=a9cf5df0-652f-4212-a19c-a5e1b494b40b.MOBGTAGPCNEPMZTB.SEARCH&ppt=None&ppn=None&ssid=v2m7dm208w0000001763013048773&qH=ea61cd3ec4cf3451
+          - generic [ref=e990]:
+            - generic [ref=e991]:
+              - img "Apple iPhone 15 (Yellow, 256 GB)" [ref=e994]
+              - generic: Currently unavailable
+            - generic [ref=e1000]: Add to Compare
+            - img [ref=e1003]
+          - generic [ref=e1005]:
+            - generic [ref=e1006]:
+              - generic [ref=e1007]: Apple iPhone 15 (Yellow, 256 GB)
+              - generic [ref=e1008]:
+                - generic [ref=e1010]:
+                  - text: "4.6"
+                  - img [ref=e1011]
+                - generic [ref=e1013]: 2,69,391 Ratings & 9,459 Reviews
+              - list [ref=e1015]:
+                - listitem [ref=e1016]: • 256 GB ROM
+                - listitem [ref=e1017]: • 15.49 cm (6.1 inch) Super Retina XDR Display
+                - listitem [ref=e1018]: • 48MP + 12MP | 12MP Front Camera
+                - listitem [ref=e1019]: • A16 Bionic Chip, 6 Core Processor Processor
+                - listitem [ref=e1020]: • 1 year warranty for phone and 1 year warranty for in Box Accessories.
+            - generic [ref=e1021]:
+              - generic [ref=e1024]: ₹69,900
+              - img [ref=e1026]
+              - generic [ref=e1028]:
+                - generic [ref=e1029]: Upto
+                - generic [ref=e1030]: ₹47,300
+                - generic [ref=e1031]: Off on Exchange
+              - generic [ref=e1034]: Bank Offer
+        - link "Apple iPhone 15 (Yellow, 512 GB) Currently unavailable Add to Compare Apple iPhone 15 (Yellow, 512 GB) 4.6 2,69,391 Ratings & 9,459 Reviews • 512 GB ROM • 15.49 cm (6.1 inch) Super Retina XDR Display • 48MP + 12MP | 12MP Front Camera • A16 Bionic Chip, 6 Core Processor Processor • 1 year warranty for phone and 1 year warranty for in Box Accessories. ₹89,900 Upto ₹47,300 Off on Exchange Bank Offer" [ref=e1039] [cursor=pointer]:
+          - /url: /apple-iphone-15-yellow-512-gb/p/itmb7571302e14f1?pid=MOBGTAGPPKPQTZVZ&lid=LSTMOBGTAGPPKPQTZVZXQIYHZ&marketplace=FLIPKART&q=iPhone+15&store=tyy%2F4io&srno=s_1_14&otracker=search&otracker1=search&fm=organic&iid=a9cf5df0-652f-4212-a19c-a5e1b494b40b.MOBGTAGPPKPQTZVZ.SEARCH&ppt=None&ppn=None&ssid=v2m7dm208w0000001763013048773&qH=ea61cd3ec4cf3451
+          - generic [ref=e1040]:
+            - generic [ref=e1041]:
+              - img "Apple iPhone 15 (Yellow, 512 GB)" [ref=e1044]
+              - generic: Currently unavailable
+            - generic [ref=e1050]: Add to Compare
+            - img [ref=e1053]
+          - generic [ref=e1055]:
+            - generic [ref=e1056]:
+              - generic [ref=e1057]: Apple iPhone 15 (Yellow, 512 GB)
+              - generic [ref=e1058]:
+                - generic [ref=e1060]:
+                  - text: "4.6"
+                  - img [ref=e1061]
+                - generic [ref=e1063]: 2,69,391 Ratings & 9,459 Reviews
+              - list [ref=e1065]:
+                - listitem [ref=e1066]: • 512 GB ROM
+                - listitem [ref=e1067]: • 15.49 cm (6.1 inch) Super Retina XDR Display
+                - listitem [ref=e1068]: • 48MP + 12MP | 12MP Front Camera
+                - listitem [ref=e1069]: • A16 Bionic Chip, 6 Core Processor Processor
+                - listitem [ref=e1070]: • 1 year warranty for phone and 1 year warranty for in Box Accessories.
+            - generic [ref=e1071]:
+              - generic [ref=e1074]: ₹89,900
+              - img [ref=e1076]
+              - generic [ref=e1078]:
+                - generic [ref=e1079]: Upto
+                - generic [ref=e1080]: ₹47,300
+                - generic [ref=e1081]: Off on Exchange
+              - generic [ref=e1084]: Bank Offer
+        - link "Apple iPhone 15 (Pink, 512 GB) Currently unavailable Add to Compare Apple iPhone 15 (Pink, 512 GB) 4.6 2,69,391 Ratings & 9,459 Reviews • 512 GB ROM • 15.49 cm (6.1 inch) Super Retina XDR Display • 48MP + 12MP | 12MP Front Camera • A16 Bionic Chip, 6 Core Processor Processor • 1 year warranty for phone and 1 year warranty for in Box Accessories. ₹89,900 Upto ₹47,300 Off on Exchange Bank Offer" [ref=e1089] [cursor=pointer]:
+          - /url: /apple-iphone-15-pink-512-gb/p/itm199cb71dd211d?pid=MOBGTAGPASPYHVXZ&lid=LSTMOBGTAGPASPYHVXZTWY3GR&marketplace=FLIPKART&q=iPhone+15&store=tyy%2F4io&srno=s_1_15&otracker=search&otracker1=search&fm=organic&iid=a9cf5df0-652f-4212-a19c-a5e1b494b40b.MOBGTAGPASPYHVXZ.SEARCH&ppt=None&ppn=None&ssid=v2m7dm208w0000001763013048773&qH=ea61cd3ec4cf3451
+          - generic [ref=e1090]:
+            - generic [ref=e1091]:
+              - img "Apple iPhone 15 (Pink, 512 GB)" [ref=e1094]
+              - generic: Currently unavailable
+            - generic [ref=e1100]: Add to Compare
+            - img [ref=e1103]
+          - generic [ref=e1105]:
+            - generic [ref=e1106]:
+              - generic [ref=e1107]: Apple iPhone 15 (Pink, 512 GB)
+              - generic [ref=e1108]:
+                - generic [ref=e1110]:
+                  - text: "4.6"
+                  - img [ref=e1111]
+                - generic [ref=e1113]: 2,69,391 Ratings & 9,459 Reviews
+              - list [ref=e1115]:
+                - listitem [ref=e1116]: • 512 GB ROM
+                - listitem [ref=e1117]: • 15.49 cm (6.1 inch) Super Retina XDR Display
+                - listitem [ref=e1118]: • 48MP + 12MP | 12MP Front Camera
+                - listitem [ref=e1119]: • A16 Bionic Chip, 6 Core Processor Processor
+                - listitem [ref=e1120]: • 1 year warranty for phone and 1 year warranty for in Box Accessories.
+            - generic [ref=e1121]:
+              - generic [ref=e1124]: ₹89,900
+              - img [ref=e1126]
+              - generic [ref=e1128]:
+                - generic [ref=e1129]: Upto
+                - generic [ref=e1130]: ₹47,300
+                - generic [ref=e1131]: Off on Exchange
+              - generic [ref=e1134]: Bank Offer
+        - link "Apple iPhone 15 Plus (Black, 128 GB) Add to Compare Apple iPhone 15 Plus (Black, 128 GB) 4.6 47,236 Ratings & 2,596 Reviews • 128 GB ROM • 17.02 cm (6.7 inch) Super Retina XDR Display • 48MP + 12MP | 12MP Front Camera • A16 Bionic Chip, 6 Core Processor Processor • 1 year warranty for phone and 1 year warranty for in Box Accessories. ₹69,900 Only 1 left Upto ₹47,300 Off on Exchange" [ref=e1139] [cursor=pointer]:
+          - /url: /apple-iphone-15-plus-black-128-gb/p/itme3a53984760fb?pid=MOBGTAGPNRQA7CS3&lid=LSTMOBGTAGPNRQA7CS3YEKCQO&marketplace=FLIPKART&q=iPhone+15&store=tyy%2F4io&srno=s_1_16&otracker=search&otracker1=search&fm=organic&iid=a9cf5df0-652f-4212-a19c-a5e1b494b40b.MOBGTAGPNRQA7CS3.SEARCH&ppt=None&ppn=None&ssid=v2m7dm208w0000001763013048773&qH=ea61cd3ec4cf3451
+          - generic [ref=e1140]:
+            - img "Apple iPhone 15 Plus (Black, 128 GB)" [ref=e1144]
+            - generic [ref=e1150]: Add to Compare
+            - img [ref=e1153]
+          - generic [ref=e1155]:
+            - generic [ref=e1156]:
+              - generic [ref=e1157]: Apple iPhone 15 Plus (Black, 128 GB)
+              - generic [ref=e1158]:
+                - generic [ref=e1160]:
+                  - text: "4.6"
+                  - img [ref=e1161]
+                - generic [ref=e1163]: 47,236 Ratings & 2,596 Reviews
+              - list [ref=e1165]:
+                - listitem [ref=e1166]: • 128 GB ROM
+                - listitem [ref=e1167]: • 17.02 cm (6.7 inch) Super Retina XDR Display
+                - listitem [ref=e1168]: • 48MP + 12MP | 12MP Front Camera
+                - listitem [ref=e1169]: • A16 Bionic Chip, 6 Core Processor Processor
+                - listitem [ref=e1170]: • 1 year warranty for phone and 1 year warranty for in Box Accessories.
+            - generic [ref=e1171]:
+              - generic [ref=e1174]: ₹69,900
+              - img [ref=e1176]
+              - generic [ref=e1179]: Only 1 left
+              - generic [ref=e1181]:
+                - generic [ref=e1182]: Upto
+                - generic [ref=e1183]: ₹47,300
+                - generic [ref=e1184]: Off on Exchange
+        - link "Apple iPhone 15 Plus (Pink, 128 GB) Add to Compare Apple iPhone 15 Plus (Pink, 128 GB) 4.6 47,236 Ratings & 2,596 Reviews • 128 GB ROM • 17.02 cm (6.7 inch) Super Retina XDR Display • 48MP + 12MP | 12MP Front Camera • A16 Bionic Chip, 6 Core Processor Processor • 1 year warranty for phone and 1 year warranty for in Box Accessories. ₹69,900 Only 3 left Upto ₹47,300 Off on Exchange" [ref=e1189] [cursor=pointer]:
+          - /url: /apple-iphone-15-plus-pink-128-gb/p/itmecb6209a78172?pid=MOBGTAGPXUWEXXWY&lid=LSTMOBGTAGPXUWEXXWYSEAZVW&marketplace=FLIPKART&q=iPhone+15&store=tyy%2F4io&srno=s_1_17&otracker=search&otracker1=search&fm=organic&iid=a9cf5df0-652f-4212-a19c-a5e1b494b40b.MOBGTAGPXUWEXXWY.SEARCH&ppt=None&ppn=None&ssid=v2m7dm208w0000001763013048773&qH=ea61cd3ec4cf3451
+          - generic [ref=e1190]:
+            - img "Apple iPhone 15 Plus (Pink, 128 GB)" [ref=e1194]
+            - generic [ref=e1200]: Add to Compare
+            - img [ref=e1203]
+          - generic [ref=e1205]:
+            - generic [ref=e1206]:
+              - generic [ref=e1207]: Apple iPhone 15 Plus (Pink, 128 GB)
+              - generic [ref=e1208]:
+                - generic [ref=e1210]:
+                  - text: "4.6"
+                  - img [ref=e1211]
+                - generic [ref=e1213]: 47,236 Ratings & 2,596 Reviews
+              - list [ref=e1215]:
+                - listitem [ref=e1216]: • 128 GB ROM
+                - listitem [ref=e1217]: • 17.02 cm (6.7 inch) Super Retina XDR Display
+                - listitem [ref=e1218]: • 48MP + 12MP | 12MP Front Camera
+                - listitem [ref=e1219]: • A16 Bionic Chip, 6 Core Processor Processor
+                - listitem [ref=e1220]: • 1 year warranty for phone and 1 year warranty for in Box Accessories.
+            - generic [ref=e1221]:
+              - generic [ref=e1224]: ₹69,900
+              - img [ref=e1226]
+              - generic [ref=e1229]: Only 3 left
+              - generic [ref=e1231]:
+                - generic [ref=e1232]: Upto
+                - generic [ref=e1233]: ₹47,300
+                - generic [ref=e1234]: Off on Exchange
+        - link "Apple iPhone 15 Plus (Green, 128 GB) Currently unavailable Add to Compare Apple iPhone 15 Plus (Green, 128 GB) 4.6 47,236 Ratings & 2,596 Reviews • 128 GB ROM • 17.02 cm (6.7 inch) Super Retina XDR Display • 48MP + 12MP | 12MP Front Camera • A16 Bionic Chip, 6 Core Processor Processor • 1 year warranty for phone and 1 year warranty for in Box Accessories. ₹69,900 Upto ₹47,300 Off on Exchange Bank Offer" [ref=e1239] [cursor=pointer]:
+          - /url: /apple-iphone-15-plus-green-128-gb/p/itmaa50abb5e6c3b?pid=MOBGTAGPJVGHTAYC&lid=LSTMOBGTAGPJVGHTAYCV2RJGH&marketplace=FLIPKART&q=iPhone+15&store=tyy%2F4io&srno=s_1_18&otracker=search&otracker1=search&fm=organic&iid=a9cf5df0-652f-4212-a19c-a5e1b494b40b.MOBGTAGPJVGHTAYC.SEARCH&ppt=None&ppn=None&ssid=v2m7dm208w0000001763013048773&qH=ea61cd3ec4cf3451
+          - generic [ref=e1240]:
+            - generic [ref=e1241]:
+              - img "Apple iPhone 15 Plus (Green, 128 GB)" [ref=e1244]
+              - generic: Currently unavailable
+            - generic [ref=e1250]: Add to Compare
+            - img [ref=e1253]
+          - generic [ref=e1255]:
+            - generic [ref=e1256]:
+              - generic [ref=e1257]: Apple iPhone 15 Plus (Green, 128 GB)
+              - generic [ref=e1258]:
+                - generic [ref=e1260]:
+                  - text: "4.6"
+                  - img [ref=e1261]
+                - generic [ref=e1263]: 47,236 Ratings & 2,596 Reviews
+              - list [ref=e1265]:
+                - listitem [ref=e1266]: • 128 GB ROM
+                - listitem [ref=e1267]: • 17.02 cm (6.7 inch) Super Retina XDR Display
+                - listitem [ref=e1268]: • 48MP + 12MP | 12MP Front Camera
+                - listitem [ref=e1269]: • A16 Bionic Chip, 6 Core Processor Processor
+                - listitem [ref=e1270]: • 1 year warranty for phone and 1 year warranty for in Box Accessories.
+            - generic [ref=e1271]:
+              - generic [ref=e1274]: ₹69,900
+              - img [ref=e1276]
+              - generic [ref=e1278]:
+                - generic [ref=e1279]: Upto
+                - generic [ref=e1280]: ₹47,300
+                - generic [ref=e1281]: Off on Exchange
+              - generic [ref=e1284]: Bank Offer
+        - link "Apple iPhone 15 Plus (Green, 256 GB) Currently unavailable Add to Compare Apple iPhone 15 Plus (Green, 256 GB) 4.6 47,236 Ratings & 2,596 Reviews • 256 GB ROM • 17.02 cm (6.7 inch) Super Retina XDR Display • 48MP + 12MP | 12MP Front Camera • A16 Bionic Chip, 6 Core Processor Processor • 1 year warranty for phone and 1 year warranty for in Box Accessories. ₹79,900 Upto ₹47,300 Off on Exchange Bank Offer" [ref=e1289] [cursor=pointer]:
+          - /url: /apple-iphone-15-plus-green-256-gb/p/itm9784729def342?pid=MOBGTAGPRSYPVZXR&lid=LSTMOBGTAGPRSYPVZXRROQ2QF&marketplace=FLIPKART&q=iPhone+15&store=tyy%2F4io&srno=s_1_19&otracker=search&otracker1=search&fm=organic&iid=a9cf5df0-652f-4212-a19c-a5e1b494b40b.MOBGTAGPRSYPVZXR.SEARCH&ppt=None&ppn=None&ssid=v2m7dm208w0000001763013048773&qH=ea61cd3ec4cf3451
+          - generic [ref=e1290]:
+            - generic [ref=e1291]:
+              - img "Apple iPhone 15 Plus (Green, 256 GB)" [ref=e1294]
+              - generic: Currently unavailable
+            - generic [ref=e1300]: Add to Compare
+            - img [ref=e1303]
+          - generic [ref=e1305]:
+            - generic [ref=e1306]:
+              - generic [ref=e1307]: Apple iPhone 15 Plus (Green, 256 GB)
+              - generic [ref=e1308]:
+                - generic [ref=e1310]:
+                  - text: "4.6"
+                  - img [ref=e1311]
+                - generic [ref=e1313]: 47,236 Ratings & 2,596 Reviews
+              - list [ref=e1315]:
+                - listitem [ref=e1316]: • 256 GB ROM
+                - listitem [ref=e1317]: • 17.02 cm (6.7 inch) Super Retina XDR Display
+                - listitem [ref=e1318]: • 48MP + 12MP | 12MP Front Camera
+                - listitem [ref=e1319]: • A16 Bionic Chip, 6 Core Processor Processor
+                - listitem [ref=e1320]: • 1 year warranty for phone and 1 year warranty for in Box Accessories.
+            - generic [ref=e1321]:
+              - generic [ref=e1324]: ₹79,900
+              - img [ref=e1326]
+              - generic [ref=e1328]:
+                - generic [ref=e1329]: Upto
+                - generic [ref=e1330]: ₹47,300
+                - generic [ref=e1331]: Off on Exchange
+              - generic [ref=e1334]: Bank Offer
+        - link "Apple iPhone 15 Plus (Blue, 128 GB) Currently unavailable Add to Compare Apple iPhone 15 Plus (Blue, 128 GB) 4.6 47,236 Ratings & 2,596 Reviews • 128 GB ROM • 17.02 cm (6.7 inch) Super Retina XDR Display • 48MP + 12MP | 12MP Front Camera • A16 Bionic Chip, 6 Core Processor Processor • 1 year warranty for phone and 1 year warranty for in Box Accessories. ₹69,900 Upto ₹47,300 Off on Exchange Bank Offer" [ref=e1339] [cursor=pointer]:
+          - /url: /apple-iphone-15-plus-blue-128-gb/p/itm4022c14383050?pid=MOBGTAGPE4F2HAW7&lid=LSTMOBGTAGPE4F2HAW7WFN3UG&marketplace=FLIPKART&q=iPhone+15&store=tyy%2F4io&srno=s_1_20&otracker=search&otracker1=search&fm=organic&iid=a9cf5df0-652f-4212-a19c-a5e1b494b40b.MOBGTAGPE4F2HAW7.SEARCH&ppt=None&ppn=None&ssid=v2m7dm208w0000001763013048773&qH=ea61cd3ec4cf3451
+          - generic [ref=e1340]:
+            - generic [ref=e1341]:
+              - img "Apple iPhone 15 Plus (Blue, 128 GB)" [ref=e1344]
+              - generic: Currently unavailable
+            - generic [ref=e1350]: Add to Compare
+            - img [ref=e1353]
+          - generic [ref=e1355]:
+            - generic [ref=e1356]:
+              - generic [ref=e1357]: Apple iPhone 15 Plus (Blue, 128 GB)
+              - generic [ref=e1358]:
+                - generic [ref=e1360]:
+                  - text: "4.6"
+                  - img [ref=e1361]
+                - generic [ref=e1363]: 47,236 Ratings & 2,596 Reviews
+              - list [ref=e1365]:
+                - listitem [ref=e1366]: • 128 GB ROM
+                - listitem [ref=e1367]: • 17.02 cm (6.7 inch) Super Retina XDR Display
+                - listitem [ref=e1368]: • 48MP + 12MP | 12MP Front Camera
+                - listitem [ref=e1369]: • A16 Bionic Chip, 6 Core Processor Processor
+                - listitem [ref=e1370]: • 1 year warranty for phone and 1 year warranty for in Box Accessories.
+            - generic [ref=e1371]:
+              - generic [ref=e1374]: ₹69,900
+              - img [ref=e1376]
+              - generic [ref=e1378]:
+                - generic [ref=e1379]: Upto
+                - generic [ref=e1380]: ₹47,300
+                - generic [ref=e1381]: Off on Exchange
+              - generic [ref=e1384]: Bank Offer
+        - link "Apple iPhone 15 Plus (Blue, 512 GB) Currently unavailable Add to Compare Apple iPhone 15 Plus (Blue, 512 GB) 4.6 47,236 Ratings & 2,596 Reviews • 512 GB ROM • 17.02 cm (6.7 inch) Super Retina XDR Display • 48MP + 12MP | 12MP Front Camera • A16 Bionic Chip, 6 Core Processor Processor • 1 year warranty for phone and 1 year warranty for in Box Accessories. ₹99,900 Upto ₹47,300 Off on Exchange Bank Offer" [ref=e1389] [cursor=pointer]:
+          - /url: /apple-iphone-15-plus-blue-512-gb/p/itm242327ccd19e1?pid=MOBGTAGP3FHFJKZT&lid=LSTMOBGTAGP3FHFJKZTWQ3ZOO&marketplace=FLIPKART&q=iPhone+15&store=tyy%2F4io&srno=s_1_21&otracker=search&otracker1=search&fm=organic&iid=a9cf5df0-652f-4212-a19c-a5e1b494b40b.MOBGTAGP3FHFJKZT.SEARCH&ppt=None&ppn=None&ssid=v2m7dm208w0000001763013048773&qH=ea61cd3ec4cf3451
+          - generic [ref=e1390]:
+            - generic [ref=e1391]:
+              - img "Apple iPhone 15 Plus (Blue, 512 GB)" [ref=e1394]
+              - generic: Currently unavailable
+            - generic [ref=e1400]: Add to Compare
+            - img [ref=e1403]
+          - generic [ref=e1405]:
+            - generic [ref=e1406]:
+              - generic [ref=e1407]: Apple iPhone 15 Plus (Blue, 512 GB)
+              - generic [ref=e1408]:
+                - generic [ref=e1410]:
+                  - text: "4.6"
+                  - img [ref=e1411]
+                - generic [ref=e1413]: 47,236 Ratings & 2,596 Reviews
+              - list [ref=e1415]:
+                - listitem [ref=e1416]: • 512 GB ROM
+                - listitem [ref=e1417]: • 17.02 cm (6.7 inch) Super Retina XDR Display
+                - listitem [ref=e1418]: • 48MP + 12MP | 12MP Front Camera
+                - listitem [ref=e1419]: • A16 Bionic Chip, 6 Core Processor Processor
+                - listitem [ref=e1420]: • 1 year warranty for phone and 1 year warranty for in Box Accessories.
+            - generic [ref=e1421]:
+              - generic [ref=e1424]: ₹99,900
+              - img [ref=e1426]
+              - generic [ref=e1428]:
+                - generic [ref=e1429]: Upto
+                - generic [ref=e1430]: ₹47,300
+                - generic [ref=e1431]: Off on Exchange
+              - generic [ref=e1434]: Bank Offer
+        - link "Apple iPhone 15 Plus (Green, 512 GB) Currently unavailable Add to Compare Apple iPhone 15 Plus (Green, 512 GB) 4.6 47,236 Ratings & 2,596 Reviews • 512 GB ROM • 17.02 cm (6.7 inch) Super Retina XDR Display • 48MP + 12MP | 12MP Front Camera • A16 Bionic Chip, 6 Core Processor Processor • 1 year warranty for phone and 1 year warranty for in Box Accessories. ₹99,900 Upto ₹47,300 Off on Exchange Bank Offer" [ref=e1439] [cursor=pointer]:
+          - /url: /apple-iphone-15-plus-green-512-gb/p/itmee085c4749aab?pid=MOBGTAGPDNFAZK2T&lid=LSTMOBGTAGPDNFAZK2TNBVWAM&marketplace=FLIPKART&q=iPhone+15&store=tyy%2F4io&srno=s_1_22&otracker=search&otracker1=search&fm=organic&iid=a9cf5df0-652f-4212-a19c-a5e1b494b40b.MOBGTAGPDNFAZK2T.SEARCH&ppt=None&ppn=None&ssid=v2m7dm208w0000001763013048773&qH=ea61cd3ec4cf3451
+          - generic [ref=e1440]:
+            - generic [ref=e1441]:
+              - img "Apple iPhone 15 Plus (Green, 512 GB)" [ref=e1444]
+              - generic: Currently unavailable
+            - generic [ref=e1450]: Add to Compare
+            - img [ref=e1453]
+          - generic [ref=e1455]:
+            - generic [ref=e1456]:
+              - generic [ref=e1457]: Apple iPhone 15 Plus (Green, 512 GB)
+              - generic [ref=e1458]:
+                - generic [ref=e1460]:
+                  - text: "4.6"
+                  - img [ref=e1461]
+                - generic [ref=e1463]: 47,236 Ratings & 2,596 Reviews
+              - list [ref=e1465]:
+                - listitem [ref=e1466]: • 512 GB ROM
+                - listitem [ref=e1467]: • 17.02 cm (6.7 inch) Super Retina XDR Display
+                - listitem [ref=e1468]: • 48MP + 12MP | 12MP Front Camera
+                - listitem [ref=e1469]: • A16 Bionic Chip, 6 Core Processor Processor
+                - listitem [ref=e1470]: • 1 year warranty for phone and 1 year warranty for in Box Accessories.
+            - generic [ref=e1471]:
+              - generic [ref=e1474]: ₹99,900
+              - img [ref=e1476]
+              - generic [ref=e1478]:
+                - generic [ref=e1479]: Upto
+                - generic [ref=e1480]: ₹47,300
+                - generic [ref=e1481]: Off on Exchange
+              - generic [ref=e1484]: Bank Offer
+        - link "Apple iPhone 15 Plus (Yellow, 128 GB) Currently unavailable Add to Compare Apple iPhone 15 Plus (Yellow, 128 GB) 4.6 47,236 Ratings & 2,596 Reviews • 128 GB ROM • 17.02 cm (6.7 inch) Super Retina XDR Display • 48MP + 12MP | 12MP Front Camera • A16 Bionic Chip, 6 Core Processor Processor • 1 year warranty for phone and 1 year warranty for in Box Accessories. ₹69,900 Upto ₹47,300 Off on Exchange Bank Offer" [ref=e1489] [cursor=pointer]:
+          - /url: /apple-iphone-15-plus-yellow-128-gb/p/itm94bb31f2af05a?pid=MOBGTAGPVSMQYGZX&lid=LSTMOBGTAGPVSMQYGZXNTFFPK&marketplace=FLIPKART&q=iPhone+15&store=tyy%2F4io&srno=s_1_23&otracker=search&otracker1=search&fm=organic&iid=a9cf5df0-652f-4212-a19c-a5e1b494b40b.MOBGTAGPVSMQYGZX.SEARCH&ppt=None&ppn=None&ssid=v2m7dm208w0000001763013048773&qH=ea61cd3ec4cf3451
+          - generic [ref=e1490]:
+            - generic [ref=e1491]:
+              - img "Apple iPhone 15 Plus (Yellow, 128 GB)" [ref=e1494]
+              - generic: Currently unavailable
+            - generic [ref=e1500]: Add to Compare
+            - img [ref=e1503]
+          - generic [ref=e1505]:
+            - generic [ref=e1506]:
+              - generic [ref=e1507]: Apple iPhone 15 Plus (Yellow, 128 GB)
+              - generic [ref=e1508]:
+                - generic [ref=e1510]:
+                  - text: "4.6"
+                  - img [ref=e1511]
+                - generic [ref=e1513]: 47,236 Ratings & 2,596 Reviews
+              - list [ref=e1515]:
+                - listitem [ref=e1516]: • 128 GB ROM
+                - listitem [ref=e1517]: • 17.02 cm (6.7 inch) Super Retina XDR Display
+                - listitem [ref=e1518]: • 48MP + 12MP | 12MP Front Camera
+                - listitem [ref=e1519]: • A16 Bionic Chip, 6 Core Processor Processor
+                - listitem [ref=e1520]: • 1 year warranty for phone and 1 year warranty for in Box Accessories.
+            - generic [ref=e1521]:
+              - generic [ref=e1524]: ₹69,900
+              - img [ref=e1526]
+              - generic [ref=e1528]:
+                - generic [ref=e1529]: Upto
+                - generic [ref=e1530]: ₹47,300
+                - generic [ref=e1531]: Off on Exchange
+              - generic [ref=e1534]: Bank Offer
+        - link "Apple iPhone 15 Pro (Natural Titanium, 128 GB) Currently unavailable Add to Compare Apple iPhone 15 Pro (Natural Titanium, 128 GB) 4.7 3,133 Ratings & 160 Reviews • 128 GB ROM • 15.49 cm (6.1 inch) Super Retina XDR Display • 48MP + 12MP + 12MP | 12MP Front Camera • A17 Pro Chip, 6 Core Processor Processor • 1 year warranty for phone and 1 year warranty for in Box Accessories. ₹1,34,900 Upto ₹47,300 Off on Exchange Bank Offer" [ref=e1539] [cursor=pointer]:
+          - /url: /apple-iphone-15-pro-natural-titanium-128-gb/p/itm7ffb1e9990edd?pid=MOBGTAGP38MFPN6Q&lid=LSTMOBGTAGP38MFPN6QM0P7P5&marketplace=FLIPKART&q=iPhone+15&store=tyy%2F4io&srno=s_1_24&otracker=search&otracker1=search&fm=organic&iid=a9cf5df0-652f-4212-a19c-a5e1b494b40b.MOBGTAGP38MFPN6Q.SEARCH&ppt=None&ppn=None&ssid=v2m7dm208w0000001763013048773&qH=ea61cd3ec4cf3451
+          - generic [ref=e1540]:
+            - generic [ref=e1541]:
+              - img "Apple iPhone 15 Pro (Natural Titanium, 128 GB)" [ref=e1544]
+              - generic: Currently unavailable
+            - generic [ref=e1550]: Add to Compare
+            - img [ref=e1553]
+          - generic [ref=e1555]:
+            - generic [ref=e1556]:
+              - generic [ref=e1557]: Apple iPhone 15 Pro (Natural Titanium, 128 GB)
+              - generic [ref=e1558]:
+                - generic [ref=e1560]:
+                  - text: "4.7"
+                  - img [ref=e1561]
+                - generic [ref=e1563]: 3,133 Ratings & 160 Reviews
+              - list [ref=e1565]:
+                - listitem [ref=e1566]: • 128 GB ROM
+                - listitem [ref=e1567]: • 15.49 cm (6.1 inch) Super Retina XDR Display
+                - listitem [ref=e1568]: • 48MP + 12MP + 12MP | 12MP Front Camera
+                - listitem [ref=e1569]: • A17 Pro Chip, 6 Core Processor Processor
+                - listitem [ref=e1570]: • 1 year warranty for phone and 1 year warranty for in Box Accessories.
+            - generic [ref=e1571]:
+              - generic [ref=e1574]: ₹1,34,900
+              - img [ref=e1576]
+              - generic [ref=e1578]:
+                - generic [ref=e1579]: Upto
+                - generic [ref=e1580]: ₹47,300
+                - generic [ref=e1581]: Off on Exchange
+              - generic [ref=e1584]: Bank Offer
+        - generic [ref=e1587]:
+          - generic [ref=e1588]: Page 1 of 28
+          - navigation [ref=e1589]:
+            - link "1" [ref=e1590] [cursor=pointer]:
+              - /url: /search?q=iPhone+15&otracker=search&otracker1=search&marketplace=FLIPKART&as-show=off&as=off&page=1
+            - link "2" [ref=e1591] [cursor=pointer]:
+              - /url: /search?q=iPhone+15&otracker=search&otracker1=search&marketplace=FLIPKART&as-show=off&as=off&page=2
+            - link "3" [ref=e1592] [cursor=pointer]:
+              - /url: /search?q=iPhone+15&otracker=search&otracker1=search&marketplace=FLIPKART&as-show=off&as=off&page=3
+            - link "4" [ref=e1593] [cursor=pointer]:
+              - /url: /search?q=iPhone+15&otracker=search&otracker1=search&marketplace=FLIPKART&as-show=off&as=off&page=4
+            - link "5" [ref=e1594] [cursor=pointer]:
+              - /url: /search?q=iPhone+15&otracker=search&otracker1=search&marketplace=FLIPKART&as-show=off&as=off&page=5
+            - link "6" [ref=e1595] [cursor=pointer]:
+              - /url: /search?q=iPhone+15&otracker=search&otracker1=search&marketplace=FLIPKART&as-show=off&as=off&page=6
+            - link "7" [ref=e1596] [cursor=pointer]:
+              - /url: /search?q=iPhone+15&otracker=search&otracker1=search&marketplace=FLIPKART&as-show=off&as=off&page=7
+            - link "8" [ref=e1597] [cursor=pointer]:
+              - /url: /search?q=iPhone+15&otracker=search&otracker1=search&marketplace=FLIPKART&as-show=off&as=off&page=8
+            - link "9" [ref=e1598] [cursor=pointer]:
+              - /url: /search?q=iPhone+15&otracker=search&otracker1=search&marketplace=FLIPKART&as-show=off&as=off&page=9
+            - link "10" [ref=e1599] [cursor=pointer]:
+              - /url: /search?q=iPhone+15&otracker=search&otracker1=search&marketplace=FLIPKART&as-show=off&as=off&page=10
+            - link "Next" [ref=e1600] [cursor=pointer]:
+              - /url: /search?q=iPhone+15&otracker=search&otracker1=search&marketplace=FLIPKART&as-show=off&as=off&page=2
+        - generic [ref=e1602]:
+          - text: Did you find what you were looking for?
+          - generic [ref=e1603]:
+            - generic [ref=e1604] [cursor=pointer]: "Yes"
+            - generic [ref=e1605] [cursor=pointer]: "No"
+    - generic [ref=e1607]:
+      - generic [ref=e1608]: Reviews for Popular Mobiles
+      - generic [ref=e1609]:
+        - generic [ref=e1610]:
+          - generic [ref=e1612]:
+            - img "Apple iPhone 15 Pro (Natural Titanium, 128 GB)"
+          - generic [ref=e1613]:
+            - link "1. Apple iPhone 15 Pro (Natura... 4.7 3,133 Ratings&160 Reviews ₹1,34,900" [ref=e1614] [cursor=pointer]:
+              - /url: /apple-iphone-15-pro-natural-titanium-128-gb/p/itm7ffb1e9990edd?pid=MOBGTAGP38MFPN6Q&marketplace=FLIPKART
+              - generic [ref=e1616]: 1. Apple iPhone 15 Pro (Natura...
+              - generic [ref=e1617]:
+                - generic [ref=e1618]:
+                  - text: "4.7"
+                  - img [ref=e1619]
+                - generic [ref=e1620]:
+                  - text: 3,133 Ratings
+                  - generic [ref=e1621]: "&160 Reviews"
+              - generic [ref=e1624]: ₹1,34,900
+            - list [ref=e1625]:
+              - listitem [ref=e1626]: 128 GB ROM
+              - listitem [ref=e1627]: 15.49 cm (6.1 inch) Super Retina XDR Display
+              - listitem [ref=e1628]: 48MP + 12MP + 12MP | 12MP Front Camera
+        - generic [ref=e1629]:
+          - generic [ref=e1630]: Most Helpful Review
+          - generic [ref=e1632]:
+            - generic [ref=e1633]:
+              - generic [ref=e1634]:
+                - text: "5"
+                - img [ref=e1635]
+              - paragraph [ref=e1636]: Classy product
+            - generic [ref=e1640]:
+              - text: Good product very nice phone go for it
+              - text: The white colour is best for me
+            - generic [ref=e1642]:
+              - paragraph [ref=e1643]: Kamaljeet Redhu
+              - img [ref=e1644]
+              - paragraph [ref=e1648]: Certified Buyer
+              - paragraph [ref=e1649]: Jul, 2024
+        - generic [ref=e1650]:
+          - generic [ref=e1651]: Recent Review
+          - generic [ref=e1653]:
+            - generic [ref=e1654]:
+              - generic [ref=e1655]:
+                - text: "5"
+                - img [ref=e1656]
+              - paragraph [ref=e1657]: Worth every penny
+            - generic [ref=e1661]: Loved this phone. Ensure you buy a good case to protect the phone.
+            - generic [ref=e1663]:
+              - paragraph [ref=e1664]: Flipkart Customer
+              - img [ref=e1665]
+              - paragraph [ref=e1669]: Certified Buyer
+              - paragraph [ref=e1670]: 1 month ago
+      - generic [ref=e1671]:
+        - generic [ref=e1672]:
+          - generic [ref=e1674]:
+            - img "Apple iPhone 15 (Pink, 512 GB)"
+          - generic [ref=e1675]:
+            - link "2. Apple iPhone 15 (Pink, 512 ... 4.6 2,69,391 Ratings&9,459 Reviews ₹89,900" [ref=e1676] [cursor=pointer]:
+              - /url: /apple-iphone-15-pink-512-gb/p/itm199cb71dd211d?pid=MOBGTAGPASPYHVXZ&marketplace=FLIPKART
+              - generic [ref=e1678]: 2. Apple iPhone 15 (Pink, 512 ...
+              - generic [ref=e1679]:
+                - generic [ref=e1680]:
+                  - text: "4.6"
+                  - img [ref=e1681]
+                - generic [ref=e1682]:
+                  - text: 2,69,391 Ratings
+                  - generic [ref=e1683]: "&9,459 Reviews"
+              - generic [ref=e1686]: ₹89,900
+            - list [ref=e1687]:
+              - listitem [ref=e1688]: 512 GB ROM
+              - listitem [ref=e1689]: 15.49 cm (6.1 inch) Super Retina XDR Display
+              - listitem [ref=e1690]: 48MP + 12MP | 12MP Front Camera
+        - generic [ref=e1691]:
+          - generic [ref=e1692]: Most Helpful Review
+          - generic [ref=e1694]:
+            - generic [ref=e1695]:
+              - generic [ref=e1696]:
+                - text: "5"
+                - img [ref=e1697]
+              - paragraph [ref=e1698]: Excellent
+            - generic [ref=e1701]:
+              - generic [ref=e1702]:
+                - text: Awesome product very happy to hold this. Better In hand feel,matte finish.
+                - text: Good camera, Brighter screen with Dynamic Island, USB-C, great battery life.
+                - text: 60H...
+              - generic [ref=e1703] [cursor=pointer]: Read full review
+            - generic [ref=e1705]:
+              - paragraph [ref=e1706]: Arunji Govindaraju
+              - img [ref=e1707]
+              - paragraph [ref=e1711]: Certified Buyer
+              - paragraph [ref=e1712]: Feb, 2024
+        - generic [ref=e1713]:
+          - generic [ref=e1714]: Recent Review
+          - generic [ref=e1716]:
+            - generic [ref=e1717]:
+              - generic [ref=e1718]:
+                - text: "4"
+                - img [ref=e1719]
+              - paragraph [ref=e1720]: Worth the money
+            - generic [ref=e1723]:
+              - generic [ref=e1724]: The iPhone 15 is an amazing device with outstanding performance and a premium feel. The camera quality is top-notch, and the display is bright and vibrant. B...
+              - generic [ref=e1725] [cursor=pointer]: Read full review
+            - generic [ref=e1727]:
+              - paragraph [ref=e1728]: Abhishek Tiwari
+              - img [ref=e1729]
+              - paragraph [ref=e1733]: Certified Buyer
+              - paragraph [ref=e1734]: 5 days ago
+      - generic [ref=e1735]:
+        - generic [ref=e1736]:
+          - generic [ref=e1738]:
+            - img "Apple iPhone 15 Plus (Green, 256 GB)"
+          - generic [ref=e1739]:
+            - link "3. Apple iPhone 15 Plus (Green... 4.6 47,236 Ratings&2,596 Reviews ₹79,900" [ref=e1740] [cursor=pointer]:
+              - /url: /apple-iphone-15-plus-green-256-gb/p/itm9784729def342?pid=MOBGTAGPRSYPVZXR&marketplace=FLIPKART
+              - generic [ref=e1742]: 3. Apple iPhone 15 Plus (Green...
+              - generic [ref=e1743]:
+                - generic [ref=e1744]:
+                  - text: "4.6"
+                  - img [ref=e1745]
+                - generic [ref=e1746]:
+                  - text: 47,236 Ratings
+                  - generic [ref=e1747]: "&2,596 Reviews"
+              - generic [ref=e1750]: ₹79,900
+            - list [ref=e1751]:
+              - listitem [ref=e1752]: 256 GB ROM
+              - listitem [ref=e1753]: 17.02 cm (6.7 inch) Super Retina XDR Display
+              - listitem [ref=e1754]: 48MP + 12MP | 12MP Front Camera
+        - generic [ref=e1755]:
+          - generic [ref=e1756]: Most Helpful Review
+          - generic [ref=e1758]:
+            - generic [ref=e1759]:
+              - generic [ref=e1760]:
+                - text: "5"
+                - img [ref=e1761]
+              - paragraph [ref=e1762]: Best in the market!
+            - generic [ref=e1766]: Terrific purchase. I know it's costly for many people but it's worth every penny.
+            - generic [ref=e1768]:
+              - paragraph [ref=e1769]: SHIB HAZRA
+              - img [ref=e1770]
+              - paragraph [ref=e1774]: Certified Buyer
+              - paragraph [ref=e1775]: Nov, 2023
+        - generic [ref=e1776]:
+          - generic [ref=e1777]: Recent Review
+          - generic [ref=e1779]:
+            - generic [ref=e1780]:
+              - generic [ref=e1781]:
+                - text: "5"
+                - img [ref=e1782]
+              - paragraph [ref=e1783]: Best in the market!
+            - generic [ref=e1787]: Perfect in 2025 too. Great camera, great performance, great battery, great display. Overall too good 😊
+            - generic [ref=e1789]:
+              - paragraph [ref=e1790]: Annie Merlin
+              - img [ref=e1791]
+              - paragraph [ref=e1795]: Certified Buyer
+              - paragraph [ref=e1796]: 3 days ago
+  - contentinfo [ref=e1797]:
+    - generic [ref=e1799]:
+      - generic [ref=e1800]:
+        - generic [ref=e1801]:
+          - generic [ref=e1802]: ABOUT
+          - link "Contact Us" [ref=e1803] [cursor=pointer]:
+            - /url: /helpcentre?otracker=footer_navlinks
+          - link "About Us" [ref=e1804] [cursor=pointer]:
+            - /url: https://corporate.flipkart.net/corporate-home
+          - link "Careers" [ref=e1805] [cursor=pointer]:
+            - /url: https://www.flipkartcareers.com/?otracker=footer_navlinks
+          - link "Flipkart Stories" [ref=e1806] [cursor=pointer]:
+            - /url: http://stories.flipkart.com/?otracker=footer_navlinks
+          - link "Press" [ref=e1807] [cursor=pointer]:
+            - /url: http://stories.flipkart.com/category/top-stories/news/
+          - link "Corporate Information" [ref=e1808] [cursor=pointer]:
+            - /url: /corporate-information
+        - generic [ref=e1809]:
+          - generic [ref=e1810]: GROUP COMPANIES
+          - link "Myntra" [ref=e1811] [cursor=pointer]:
+            - /url: https://www.myntra.com/
+          - link "Cleartrip" [ref=e1812] [cursor=pointer]:
+            - /url: https://www.cleartrip.com/
+          - link "Shopsy" [ref=e1813] [cursor=pointer]:
+            - /url: https://www.shopsy.in/
+        - generic [ref=e1814]:
+          - generic [ref=e1815]: HELP
+          - link "Payments" [ref=e1816] [cursor=pointer]:
+            - /url: /pages/payments
+          - link "Shipping" [ref=e1817] [cursor=pointer]:
+            - /url: /pages/shipping
+          - link "Cancellation & Returns" [ref=e1818] [cursor=pointer]:
+            - /url: /helpcentre?catalog=55c9c6edb000002e002c1701&view=CATALOG
+          - link "FAQ" [ref=e1819] [cursor=pointer]:
+            - /url: /helpcentre?catalog=55c9c8e2b0000023002c1702&view=CATALOG
+        - generic [ref=e1820]:
+          - generic [ref=e1821]: CONSUMER POLICY
+          - link "Cancellation & Returns" [ref=e1822] [cursor=pointer]:
+            - /url: /pages/returnpolicy?otracker=footer_navlinks
+          - link "Terms Of Use" [ref=e1823] [cursor=pointer]:
+            - /url: /pages/terms?otracker=footer_navlinks
+          - link "Security" [ref=e1824] [cursor=pointer]:
+            - /url: /pages/paymentsecurity?otracker=footer_navlinks
+          - link "Privacy" [ref=e1825] [cursor=pointer]:
+            - /url: /pages/privacypolicy?otracker=footer_navlinks
+          - link "Sitemap" [ref=e1826] [cursor=pointer]:
+            - /url: /sitemap?otracker=footer_navlinks
+          - link "Grievance Redressal" [ref=e1827] [cursor=pointer]:
+            - /url: /pages/grievance-redressal-mechanism?otracker=footer_navlinks
+          - link "EPR Compliance" [ref=e1828] [cursor=pointer]:
+            - /url: /pages/ewaste-compliance-tnc?otracker=footer_navlinks
+        - generic [ref=e1830]:
+          - generic [ref=e1831]: "Mail Us:"
+          - generic [ref=e1834]:
+            - paragraph [ref=e1835]: Flipkart Internet Private Limited,
+            - paragraph [ref=e1836]: Buildings Alyssa, Begonia &
+            - paragraph [ref=e1837]: Clove Embassy Tech Village,
+            - paragraph [ref=e1838]: Outer Ring Road, Devarabeesanahalli Village,
+            - paragraph [ref=e1839]: Bengaluru, 560103,
+            - paragraph [ref=e1840]: Karnataka, India
+          - generic [ref=e1841]: Social
+          - generic [ref=e1842]:
+            - link [ref=e1844] [cursor=pointer]:
+              - /url: https://www.facebook.com/flipkart
+              - img [ref=e1845]
+            - link [ref=e1847] [cursor=pointer]:
+              - /url: https://www.twitter.com/flipkart
+              - img [ref=e1848]
+            - link [ref=e1850] [cursor=pointer]:
+              - /url: https://www.youtube.com/flipkart
+              - img [ref=e1851]
+            - link [ref=e1853] [cursor=pointer]:
+              - /url: https://www.instagram.com/flipkart
+              - img [ref=e1854]
+        - generic [ref=e1856]:
+          - generic [ref=e1857]: "Registered Office Address:"
+          - generic [ref=e1860]:
+            - paragraph [ref=e1861]: Flipkart Internet Private Limited,
+            - paragraph [ref=e1862]: Buildings Alyssa, Begonia &
+            - paragraph [ref=e1863]: Clove Embassy Tech Village,
+            - paragraph [ref=e1864]: Outer Ring Road, Devarabeesanahalli Village,
+            - paragraph [ref=e1865]: Bengaluru, 560103,
+            - paragraph [ref=e1866]: Karnataka, India
+            - paragraph [ref=e1867]: "CIN : U51109KA2012PTC066107"
+            - paragraph [ref=e1868]:
+              - text: "Telephone:"
+              - link "044-45614700" [ref=e1869] [cursor=pointer]:
+                - /url: tel:044-45614700
+              - text: /
+              - link "044-67415800" [ref=e1870] [cursor=pointer]:
+                - /url: tel:044-67415800
+      - generic [ref=e1872]:
+        - generic [ref=e1873]:
+          - img [ref=e1874]
+          - link "Become a Seller" [ref=e1875] [cursor=pointer]:
+            - /url: https://seller.flipkart.com/?utm_source=fkwebsite&utm_medium=websitedirect
+        - generic [ref=e1876]:
+          - img [ref=e1877]
+          - link "Advertise" [ref=e1878] [cursor=pointer]:
+            - /url: https://brands.flipkart.com
+        - generic [ref=e1879]:
+          - img [ref=e1880]
+          - link "Gift Cards" [ref=e1881] [cursor=pointer]:
+            - /url: /the-gift-card-store?otracker=footer_navlinks
+        - generic [ref=e1882]:
+          - img [ref=e1883]
+          - link "Help Center" [ref=e1884] [cursor=pointer]:
+            - /url: /helpcentre?otracker=footer_navlinks
+        - generic [ref=e1885]: © 2007-2025 Flipkart.com
+        - img [ref=e1886]
+```

@@ -1,0 +1,19 @@
+ [Login] Entering mobile number: 9876543210
+ [Login] Modal is visible.
+ [Login] Mobile number entered.
+ [Login] Clicked Continue button.
+ [AccountSelection] Selecting account type: MyBiz Account
+ [AccountSelection] Normalized account type: myBiz
+ [AccountSelection] Selected myBiz account.
+ [AccountSelection] Clicked outside to close MyBiz modal.
+ [AccountSelection] MyBiz modal closed.
+ [CitySelection] Selecting From city: New Delhi, India DEL Indira
+ [CitySelection] From city selected: New Delhi, India DEL Indira
+ [CitySelection] Selecting To city: Mumbai, India BOM Chhatrapati
+ [CitySelection] To city selected: Mumbai, India BOM Chhatrapati
+ [DateSelection] Selecting departure date: Thu Nov 13 (1 days from today)
+ [DateSelection] Departure date selected.
+ [DateSelection] Selecting return date: Sat Nov 15 (3 days from today)
+ [DateSelection] Return date selected.
+ [FareSelection] Selecting fare type: Student
+ [FareSelection] Fare type selected: Student
