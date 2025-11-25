@@ -1,0 +1,161 @@
+{
+  "config": {
+    "configFile": "D:\\Automation Playwright\\PWDemos\\playwright.config.ts",
+    "rootDir": "D:/Automation Playwright/PWDemos/tests",
+    "forbidOnly": false,
+    "fullyParallel": true,
+    "globalSetup": null,
+    "globalTeardown": null,
+    "globalTimeout": 0,
+    "grep": {},
+    "grepInvert": null,
+    "maxFailures": 1,
+    "metadata": {
+      "actualWorkers": 1
+    },
+    "preserveOutput": "always",
+    "reporter": [
+      [
+        "dot",
+        null
+      ],
+      [
+        "list",
+        null
+      ],
+      [
+        "json",
+        {
+          "outputFile": "report.json"
+        }
+      ],
+      [
+        "line",
+        null
+      ],
+      [
+        "D:\\Automation Playwright\\PWDemos\\node_modules\\allure-playwright\\dist\\cjs\\index.js",
+        null
+      ]
+    ],
+    "reportSlowTests": {
+      "max": 5,
+      "threshold": 300000
+    },
+    "quiet": false,
+    "projects": [
+      {
+        "outputDir": "D:/Automation Playwright/PWDemos/test-results",
+        "repeatEach": 1,
+        "retries": 0,
+        "metadata": {
+          "actualWorkers": 1
+        },
+        "id": "chromium",
+        "name": "chromium",
+        "testDir": "D:/Automation Playwright/PWDemos/tests",
+        "testIgnore": [],
+        "testMatch": [
+          "**/*.@(spec|test).?(c|m)[jt]s?(x)"
+        ],
+        "timeout": 0
+      }
+    ],
+    "shard": null,
+    "updateSnapshots": "missing",
+    "updateSourceMethod": "patch",
+    "version": "1.56.1",
+    "workers": 1,
+    "webServer": null
+  },
+  "suites": [
+    {
+      "title": "subscription.spec.ts",
+      "file": "subscription.spec.ts",
+      "column": 0,
+      "line": 0,
+      "specs": [],
+      "suites": [
+        {
+          "title": "Flow ",
+          "file": "subscription.spec.ts",
+          "line": 11,
+          "column": 6,
+          "specs": [
+            {
+              "title": "User signup and checkout",
+              "ok": true,
+              "tags": [],
+              "tests": [
+                {
+                  "timeout": 0,
+                  "annotations": [],
+                  "expectedStatus": "passed",
+                  "projectId": "chromium",
+                  "projectName": "chromium",
+                  "results": [
+                    {
+                      "workerIndex": 0,
+                      "parallelIndex": 0,
+                      "status": "passed",
+                      "duration": 67797,
+                      "errors": [],
+                      "stdout": [
+                        {
+                          "text": "Signup Successful for user: Aniket Kakade (default+1763705562501@example.com)\n"
+                        },
+                        {
+                          "text": "Selected size: M\n"
+                        },
+                        {
+                          "text": "Selected color: Black\n"
+                        },
+                        {
+                          "text": "Selected size: L\n"
+                        },
+                        {
+                          "text": "Selected color: Green\n"
+                        },
+                        {
+                          "text": "Product is visible in the cart.\n"
+                        },
+                        {
+                          "text": "Product Name in Cart: Nike react infinity run flyknit\n"
+                        },
+                        {
+                          "text": "Shipping details entered:\n      Name: Aniket Kakade\n      Phone: 9999999999\n      Address: Pune\n      City: Pune\n      Country: IN\n      Province: IN-MH\n      Postcode: 411041\n    \n"
+                        },
+                        {
+                          "text": "Shipping form filled successfully!\n"
+                        }
+                      ],
+                      "stderr": [],
+                      "retry": 0,
+                      "startTime": "2025-11-21T06:12:33.578Z",
+                      "annotations": [],
+                      "attachments": []
+                    }
+                  ],
+                  "status": "expected"
+                }
+              ],
+              "id": "7d953d1cdb8684155dd7-feed64f14825feebac91",
+              "file": "subscription.spec.ts",
+              "line": 13,
+              "column": 7
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "errors": [],
+  "stats": {
+    "startTime": "2025-11-21T06:12:32.688Z",
+    "duration": 71039.747,
+    "expected": 1,
+    "skipped": 0,
+    "unexpected": 0,
+    "flaky": 0
+  }
+}

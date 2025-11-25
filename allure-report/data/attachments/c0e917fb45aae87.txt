@@ -1,0 +1,13 @@
+Launching Demo Web Shop
+Navigating to Register page
+Filling registration details
+Submitting registration
+Clicking Continue after registration
+Logging out
+Navigating to Login page
+Logging in with registered email
+User logged in successfully.
+Navigating to Books category
+Selected book: Computing and Internet, Price: 30.00
+10.00
+Navigating to Shopping Cart

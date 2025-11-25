@@ -1,0 +1,17 @@
+Signup Successful for user: Aniket Kakade (default+1763705562501@example.com)
+Selected size: M
+Selected color: Black
+Selected size: L
+Selected color: Green
+Product is visible in the cart.
+Product Name in Cart: Nike react infinity run flyknit
+Shipping details entered:
+      Name: Aniket Kakade
+      Phone: 9999999999
+      Address: Pune
+      City: Pune
+      Country: IN
+      Province: IN-MH
+      Postcode: 411041
+    
+Shipping form filled successfully!

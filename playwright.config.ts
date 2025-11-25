@@ -10,11 +10,8 @@ export default defineConfig({
   retries: process.env.CI ? 2 : 0,
   workers: process.env.CI ? 1 : undefined,
 
-  // ✅ Reporter Section (Merged as requested)
-  reporter: [
-    ['line'],               // Terminal logs
-    ['allure-playwright'],  // Allure reporting
-  ],
+  //  Reporter Section (Merged as requested)
+  reporter: [ ["line"], ["allure-playwright"] ,['html']],
 
   use: {
     screenshot: 'only-on-failure',   // Added from your snippet

@@ -1,0 +1,9 @@
+ [Login] Entering mobile number: 12344422222
+  Modal is visible.
+  Mobile number entered.
+  Clicked Continue button.
+ [AccountSelection] Selecting account type: Personal Account
+  Normalized account type: personal
+  Selected personal account.
+  Closed personal account modal.
+ [CitySelection] Selecting From city: New Delhi, India DEL Indira

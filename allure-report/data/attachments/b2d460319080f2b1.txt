@@ -1,0 +1,9 @@
+Launching Demo Web Shop
+Navigating to Register page
+Filling registration details
+Submitting registration
+Clicking Continue after registration
+Logging out
+Navigating to Login page
+Logging in with registered email
+User logged in successfully.

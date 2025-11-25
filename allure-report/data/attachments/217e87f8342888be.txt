@@ -1,0 +1,3 @@
+Signup Successful for user: Aniket Kakade (default+1762952019242@example.com)
+Selected size: M
+Selected color: Black

@@ -1,0 +1,10 @@
+ [Login] Entering mobile number: 9876543210
+  Modal is visible.
+  Mobile number entered.
+  Clicked Continue button.
+ [AccountSelection] Selecting account type: MyBiz Account
+  Normalized account type: myBiz
+  Selected myBiz account.
+  Clicked outside to close MyBiz modal.
+  MyBiz modal closed.
+ [CitySelection] Selecting From city: New Delhi, India DEL Indira

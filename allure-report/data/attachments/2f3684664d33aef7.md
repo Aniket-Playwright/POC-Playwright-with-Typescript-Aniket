@@ -1,0 +1,1627 @@
+# Page snapshot
+
+```yaml
+- generic [ref=e3]:
+  - generic [ref=e5]:
+    - generic [ref=e6]:
+      - img "Make My Trip" [ref=e8] [cursor=pointer]
+      - list
+    - generic [ref=e10]:
+      - img "MMT's LOGO" [ref=e13] [cursor=pointer]
+      - navigation [ref=e14]:
+        - list [ref=e15]:
+          - listitem [ref=e16]:
+            - link "Flights" [ref=e18] [cursor=pointer]:
+              - /url: /flights/
+              - generic [ref=e21]: Flights
+          - listitem [ref=e22]:
+            - link "Hotels" [ref=e24] [cursor=pointer]:
+              - /url: /hotels/
+              - generic [ref=e27]: Hotels
+          - listitem [ref=e28]:
+            - link "Homestays & Villas" [ref=e30] [cursor=pointer]:
+              - /url: /homestays/
+              - generic [ref=e33]: Homestays & Villas
+          - listitem [ref=e34]:
+            - link "Holiday Packages" [ref=e36] [cursor=pointer]:
+              - /url: /holidays-india/
+              - generic [ref=e39]: Holiday Packages
+          - listitem [ref=e40]:
+            - link "Trains" [ref=e42] [cursor=pointer]:
+              - /url: /railways/
+              - generic [ref=e45]: Trains
+          - listitem [ref=e46]:
+            - link "Buses" [ref=e48] [cursor=pointer]:
+              - /url: /bus-tickets/
+              - generic [ref=e51]: Buses
+          - listitem [ref=e52]:
+            - link "Cabs" [ref=e54] [cursor=pointer]:
+              - /url: /cabs/
+              - generic [ref=e57]: Cabs
+          - listitem [ref=e58]:
+            - link "Visa" [ref=e60] [cursor=pointer]:
+              - /url: //visa.makemytrip.com/
+              - generic [ref=e63]: Visa
+          - listitem [ref=e64]:
+            - link "Forex Card & Currency" [ref=e66] [cursor=pointer]:
+              - /url: https://www.makemytrip.com/forex/
+              - generic [ref=e69]: Forex Card & Currency
+          - listitem [ref=e70]:
+            - link "Travel Insurance" [ref=e72] [cursor=pointer]:
+              - /url: https://insurance.makemytrip.com/insurance/common-landing
+              - generic [ref=e75]: Travel Insurance
+          - listitem [ref=e76]:
+            - generic [ref=e81]: More
+      - list [ref=e83]:
+        - listitem [ref=e84]:
+          - generic [ref=e90] [cursor=pointer]:
+            - generic [ref=e91]: Login or
+            - generic [ref=e92]: Create Account
+      - list [ref=e93]:
+        - listitem [ref=e94]:
+          - generic [ref=e95] [cursor=pointer]:
+            - paragraph [ref=e96]: Country
+            - paragraph [ref=e97]:
+              - generic [ref=e99]: India
+      - list [ref=e101] [cursor=pointer]:
+        - listitem [ref=e102]:
+          - paragraph [ref=e103]: Currency
+          - paragraph [ref=e104]: INR
+  - generic [ref=e108]:
+    - generic [ref=e112]:
+      - generic [ref=e113]:
+        - list [ref=e114]:
+          - listitem [ref=e115] [cursor=pointer]: One Way
+          - listitem [ref=e117] [cursor=pointer]: Round Trip
+          - listitem [ref=e119] [cursor=pointer]: Multi City
+        - paragraph [ref=e122]:
+          - text: Book
+          - link "International" [ref=e123] [cursor=pointer]:
+            - /url: /international-flights/
+          - text: and
+          - link "Domestic Flights" [ref=e124] [cursor=pointer]:
+            - /url: /flights/
+      - generic [ref=e125]:
+        - generic [ref=e126]:
+          - generic [ref=e128] [cursor=pointer]:
+            - generic [ref=e129]: From
+            - textbox "From DEL, Delhi Airport India" [ref=e130]: Delhi
+            - paragraph [ref=e131]:
+              - generic [ref=e132]: DEL, Delhi Airport India
+          - generic [ref=e133] [cursor=pointer]: ⇌
+          - generic [ref=e135] [cursor=pointer]:
+            - generic [ref=e136]: To
+            - textbox "To BLR, Bengaluru International Airport India" [ref=e137]: Bengaluru
+            - paragraph [ref=e138]:
+              - generic [ref=e139]: BLR, Bengaluru International Airport India
+          - generic [ref=e141] [cursor=pointer]:
+            - generic [ref=e142]: Departure
+            - textbox "Departure 15 Nov'25 Saturday" [ref=e143]: Friday, 14 Nov 2025
+            - paragraph [ref=e144]:
+              - generic [ref=e145]: "15"
+              - text: Nov'25
+            - paragraph [ref=e146]: Saturday
+          - generic [ref=e149] [cursor=pointer]:
+            - generic [ref=e150]: Return
+            - paragraph [ref=e151]: Tap to add a return date for bigger discounts
+          - generic [ref=e153] [cursor=pointer]:
+            - generic [ref=e154]: Travellers & Class
+            - textbox "Travellers & Class 1 Traveller Economy/Premium Economy" [ref=e155]: 0 Infant, 0 Adult, 1 Children
+            - paragraph [ref=e156]:
+              - generic [ref=e157]:
+                - generic [ref=e158]: "1"
+                - text: Traveller
+            - paragraph [ref=e159]: Economy/Premium Economy
+        - generic [ref=e160]:
+          - generic [ref=e161]:
+            - generic [ref=e163]: SPECIAL FARES
+            - generic [ref=e166]:
+              - generic [ref=e169] [cursor=pointer]:
+                - generic [ref=e170]: Regular
+                - generic [ref=e171]: Regular fares
+              - generic [ref=e172]:
+                - generic [ref=e174] [cursor=pointer]:
+                  - generic [ref=e175]: Travelling for work?
+                  - generic [ref=e177]: Unlock Extra Savings & Benefits
+                - generic [ref=e178]:
+                  - generic [ref=e181]:
+                    - paragraph [ref=e182]:
+                      - generic [ref=e183]: MMT WORK
+                    - paragraph [ref=e184]:
+                      - generic [ref=e185]: Lower cancellation/date change fees, free seat/meal on select flights & more
+                  - generic [ref=e186]:
+                    - paragraph [ref=e187]:
+                      - generic [ref=e188]: Valid GST Number mandatory
+                    - paragraph
+                  - paragraph
+              - generic [ref=e191] [cursor=pointer]:
+                - generic [ref=e192]: Student
+                - generic [ref=e193]: Extra discounts/baggage
+              - generic [ref=e196] [cursor=pointer]:
+                - generic [ref=e197]: Armed Forces
+                - generic [ref=e198]: Up to ₹ 600 off
+              - generic [ref=e201] [cursor=pointer]:
+                - generic [ref=e202]: Senior Citizen
+                - generic [ref=e203]: Up to ₹ 600 off
+              - generic [ref=e206] [cursor=pointer]:
+                - generic [ref=e207]: Doctor and Nurses
+                - generic [ref=e208]: Up to ₹ 600 off
+          - button "Flight Tracker" [ref=e211] [cursor=pointer]:
+            - generic [ref=e215]: Flight Tracker
+        - generic [ref=e219]:
+          - checkbox [ref=e222] [cursor=pointer]
+          - generic [ref=e225]:
+            - generic [ref=e227]: Add Zero Cancellation
+            - generic [ref=e229]: Get 100% refund on cancellation
+          - generic [ref=e231] [cursor=pointer]: View Details
+        - paragraph [ref=e234]:
+          - generic [ref=e235] [cursor=pointer]: Search
+    - main [ref=e236]:
+      - main [ref=e237]:
+        - generic [ref=e238]:
+          - generic [ref=e243]: Explore More
+          - list [ref=e248]:
+            - listitem [ref=e249] [cursor=pointer]:
+              - img "Where2Go_image" [ref=e251]
+              - paragraph [ref=e253]:
+                - generic [ref=e254]: Where2Go
+            - listitem [ref=e255] [cursor=pointer]:
+              - img "How2Go_image" [ref=e257]
+              - generic [ref=e258]:
+                - paragraph [ref=e259]:
+                  - generic [ref=e260]: How2Go
+                  - generic [ref=e261]: new
+                - generic [ref=e262]: Find routes to anywhere
+            - listitem [ref=e263] [cursor=pointer]:
+              - img "<span class='latoBold blackText font14'>MakeMyTrip ICICI Credit Card</span>_image" [ref=e265]
+              - generic [ref=e266]:
+                - paragraph [ref=e267]:
+                  - generic [ref=e268]: MakeMyTrip ICICI Credit Card
+                - generic [ref=e269]: Never-expiring rewards & big benefits
+            - listitem [ref=e270] [cursor=pointer]:
+              - img "MICE_image" [ref=e272]
+              - generic [ref=e273]:
+                - paragraph [ref=e274]:
+                  - generic [ref=e275]: MICE
+                - generic [ref=e276]: Offsites, Events & Meetings
+            - listitem [ref=e277] [cursor=pointer]:
+              - img "Gift Cards_image" [ref=e279]
+              - paragraph [ref=e281]:
+                - generic [ref=e282]: Gift Cards
+        - generic [ref=e283]:
+          - generic [ref=e284]:
+            - heading "Offers" [level=2] [ref=e285]
+            - list [ref=e287]:
+              - listitem [ref=e288]:
+                - generic [ref=e290] [cursor=pointer]: All Offers
+              - listitem [ref=e291]:
+                - generic [ref=e293] [cursor=pointer]: Bank Offers
+              - listitem [ref=e294]:
+                - generic [ref=e296] [cursor=pointer]: Flights
+              - listitem [ref=e297]:
+                - generic [ref=e299] [cursor=pointer]: Hotels
+              - listitem [ref=e300]:
+                - generic [ref=e302] [cursor=pointer]: Holidays
+              - listitem [ref=e303]:
+                - generic [ref=e305] [cursor=pointer]: Trains
+              - listitem [ref=e306]:
+                - generic [ref=e308] [cursor=pointer]: Cabs
+              - listitem [ref=e309]:
+                - generic [ref=e311] [cursor=pointer]: Bus
+              - listitem [ref=e312]:
+                - generic [ref=e314] [cursor=pointer]: Forex
+              - listitem [ref=e315]:
+                - generic [ref=e317] [cursor=pointer]: MORE
+            - generic [ref=e319] [cursor=pointer]: View All
+          - generic [ref=e322]:
+            - button "Previous" [ref=e323] [cursor=pointer]
+            - generic [ref=e325]:
+              - generic [ref=e326]:
+                - generic [ref=e329] [cursor=pointer]:
+                  - generic [ref=e333]:
+                    - paragraph [ref=e335]:
+                      - text: INTL FLIGHTS
+                      - generic [ref=e336]: T&C's Apply
+                    - paragraph [ref=e337]: The Year’s Biggest Deals
+                    - paragraph [ref=e339]: on flights, stays, packages, buses, cabs, trains & more.
+                  - generic [ref=e342]: BOOK NOW
+                - generic [ref=e345] [cursor=pointer]:
+                  - generic [ref=e349]:
+                    - paragraph [ref=e351]:
+                      - text: INTL FLIGHTS
+                      - generic [ref=e352]: T&C's Apply
+                    - paragraph [ref=e353]: "Special Picks of the Week: Kerala, Thailand, Europ..."
+                    - paragraph [ref=e355]: Grab up to 50% OFF* on flights, stays & more
+                  - generic [ref=e358]: BOOK NOW
+              - generic [ref=e359]:
+                - generic [ref=e362] [cursor=pointer]:
+                  - generic [ref=e366]:
+                    - paragraph [ref=e368]:
+                      - text: DOM FLIGHTS
+                      - generic [ref=e369]: T&C's Apply
+                    - paragraph [ref=e370]: Up to 25% OFF*
+                    - paragraph [ref=e372]: on domestic flights
+                  - generic [ref=e375]: BOOK NOW
+                - generic [ref=e378] [cursor=pointer]:
+                  - generic [ref=e382]:
+                    - paragraph [ref=e384]:
+                      - text: DOM HOTELS
+                      - generic [ref=e385]: T&C's Apply
+                    - paragraph [ref=e386]: Up to 40% OFF*
+                    - paragraph [ref=e388]: on hotels, villas & homestays
+                  - generic [ref=e391]: BOOK NOW
+              - generic [ref=e392]:
+                - generic [ref=e395] [cursor=pointer]:
+                  - generic [ref=e399]:
+                    - paragraph [ref=e401]:
+                      - text: DOM HOTELS
+                      - generic [ref=e402]: T&C's Apply
+                    - paragraph [ref=e403]: "Children’s Day Special Weekend Getaway:"
+                    - paragraph [ref=e405]: Book Stays with Your Family @ Up to 40% OFF* + get FREE* stay for kids.
+                  - generic [ref=e408]: BOOK NOW
+                - generic [ref=e411] [cursor=pointer]:
+                  - generic [ref=e415]:
+                    - paragraph [ref=e417]:
+                      - text: DOM FLIGHTS
+                      - generic [ref=e418]: T&C's Apply
+                    - paragraph [ref=e419]: Up to ₹10,000 OFF*
+                    - paragraph [ref=e421]: on international flights
+                  - generic [ref=e424]: BOOK NOW
+              - generic [ref=e425]:
+                - generic [ref=e428] [cursor=pointer]:
+                  - generic [ref=e432]:
+                    - paragraph [ref=e434]:
+                      - text: BUS
+                      - generic [ref=e435]: T&C's Apply
+                    - paragraph [ref=e436]: Up to ₹500 OFF*
+                    - paragraph [ref=e438]: on bus tickets
+                  - generic [ref=e441]: BOOK NOW
+                - generic [ref=e444] [cursor=pointer]:
+                  - generic [ref=e448]:
+                    - paragraph [ref=e450]:
+                      - text: HOLIDAYS
+                      - generic [ref=e451]: T&C's Apply
+                    - paragraph [ref=e452]: Up to 25% OFF*
+                    - paragraph [ref=e454]: on holiday packages
+                  - generic [ref=e457]: BOOK NOW
+              - generic [ref=e458]:
+                - generic [ref=e461] [cursor=pointer]:
+                  - generic [ref=e465]:
+                    - paragraph [ref=e467]:
+                      - text: CABS
+                      - generic [ref=e468]: T&C's Apply
+                    - paragraph [ref=e469]: Up to ₹1,000 OFF*
+                    - paragraph [ref=e471]: on outstation & airport transfer cabs
+                  - generic [ref=e474]: BOOK NOW
+                - generic [ref=e477] [cursor=pointer]:
+                  - generic [ref=e481]:
+                    - paragraph [ref=e483]:
+                      - text: RAILS
+                      - generic [ref=e484]: T&C's Apply
+                    - paragraph [ref=e485]: Up to ₹500 OFF*
+                    - paragraph [ref=e487]: for Confirmed Train Tickets or 3X Refund
+                  - generic [ref=e490]: BOOK NOW
+              - generic [ref=e491]:
+                - generic [ref=e494] [cursor=pointer]:
+                  - generic [ref=e498]:
+                    - paragraph [ref=e500]:
+                      - generic [ref=e501]: T&C's Apply
+                    - paragraph [ref=e502]: Save BIG on Tours & Attractions,
+                    - paragraph [ref=e504]: Visa, and Forex
+                  - generic [ref=e507]: BOOK NOW
+                - generic [ref=e510] [cursor=pointer]:
+                  - generic [ref=e514]:
+                    - paragraph [ref=e516]:
+                      - text: INTL FLIGHTS
+                      - generic [ref=e517]: T&C's Apply
+                    - paragraph [ref=e518]: "FROM 6 TO 9 PM DAILY:"
+                    - paragraph [ref=e520]: Get Additional ₹500 OFF* on domestic flight & hotels, trains, buses & cabs.
+                  - generic [ref=e523]: View Details
+              - generic [ref=e524]:
+                - generic [ref=e527] [cursor=pointer]:
+                  - generic [ref=e531]:
+                    - paragraph [ref=e533]:
+                      - text: INTL FLIGHTS
+                      - generic [ref=e534]: T&C's Apply
+                    - paragraph [ref=e535]: Up to 25% OFF*
+                    - paragraph [ref=e537]: on Air Asia Flights
+                  - generic [ref=e540]: BOOK NOW
+                - generic [ref=e543] [cursor=pointer]:
+                  - generic [ref=e547]:
+                    - paragraph [ref=e549]:
+                      - text: DOM HOTELS
+                      - generic [ref=e550]: T&C's Apply
+                    - paragraph [ref=e551]: Get EXTRA Savings* & Epic Deals
+                    - paragraph [ref=e553]: on Stays by IHG.
+                  - generic [ref=e556]: BOOK NOW
+              - generic [ref=e557]:
+                - generic [ref=e560] [cursor=pointer]:
+                  - generic [ref=e564]:
+                    - paragraph [ref=e566]:
+                      - text: INTL HOTELS
+                      - generic [ref=e567]: T&C's Apply
+                    - paragraph [ref=e568]: Get Additional 10% OFF*
+                    - paragraph [ref=e570]: on Amari Hotels & Resorts.
+                  - generic [ref=e573]: BOOK NOW
+                - generic [ref=e576] [cursor=pointer]:
+                  - generic [ref=e580]:
+                    - paragraph [ref=e582]:
+                      - text: INTL HOTELS
+                      - generic [ref=e583]: T&C's Apply
+                    - paragraph [ref=e584]: Get Minimum 30% OFF*
+                    - paragraph [ref=e586]: on SaffronStays.
+                  - generic [ref=e589]: BOOK NOW
+              - generic [ref=e590]:
+                - generic [ref=e593] [cursor=pointer]:
+                  - generic [ref=e597]:
+                    - paragraph [ref=e599]:
+                      - text: DOM FLIGHTS
+                      - generic [ref=e600]: T&C's Apply
+                    - paragraph [ref=e601]: "PARTNERS IN SPOTLIGHT:"
+                    - paragraph [ref=e603]: on Air Jordanian Flights
+                  - generic [ref=e606]: BOOK NOW
+                - generic [ref=e609] [cursor=pointer]:
+                  - generic [ref=e613]:
+                    - paragraph [ref=e615]:
+                      - text: DOM HOTELS
+                      - generic [ref=e616]: T&C's Apply
+                    - paragraph [ref=e617]: Get Up to 50% OFF*
+                    - paragraph [ref=e619]: on Welcomhotel.
+                  - generic [ref=e622]: BOOK NOW
+              - generic [ref=e623]:
+                - generic [ref=e626] [cursor=pointer]:
+                  - generic [ref=e630]:
+                    - paragraph [ref=e632]:
+                      - text: DOM HOTELS
+                      - generic [ref=e633]: T&C's Apply
+                    - paragraph [ref=e634]: Get Additional 10% OFF*
+                    - paragraph [ref=e636]: on Anantara Hotels & Resorts.
+                  - generic [ref=e639]: BOOK NOW
+                - generic [ref=e642] [cursor=pointer]:
+                  - generic [ref=e646]:
+                    - paragraph [ref=e648]:
+                      - text: DOM HOTELS
+                      - generic [ref=e649]: T&C's Apply
+                    - paragraph [ref=e650]: Get Additional 10% OFF*
+                    - paragraph [ref=e652]: on Berjaya Hotels & Resorts.
+                  - generic [ref=e655]: BOOK NOW
+              - generic [ref=e656]:
+                - generic [ref=e659] [cursor=pointer]:
+                  - generic [ref=e663]:
+                    - paragraph [ref=e665]:
+                      - text: DOM HOTELS
+                      - generic [ref=e666]: T&C's Apply
+                    - paragraph [ref=e667]: Up to 50% OFF*
+                    - paragraph [ref=e669]: on Stays by CGH Earth.
+                  - generic [ref=e672]: BOOK NOW
+                - generic [ref=e675] [cursor=pointer]:
+                  - generic [ref=e679]:
+                    - paragraph [ref=e681]:
+                      - text: INTL FLIGHTS
+                      - generic [ref=e682]: T&C's Apply
+                    - paragraph [ref=e683]: "LIVE NOW: Sale by AirAsia"
+                    - paragraph [ref=e685]: with flight fares to Indonesia starting @ ₹13,674*.
+                  - generic [ref=e688]: Explore Now
+              - generic [ref=e689]:
+                - generic [ref=e692] [cursor=pointer]:
+                  - generic [ref=e696]:
+                    - paragraph [ref=e698]:
+                      - text: INTL FLIGHTS
+                      - generic [ref=e699]: T&C's Apply
+                    - paragraph [ref=e700]: "Big Savings on Your Next Trip: Grab Up to 15% OFF*"
+                    - paragraph [ref=e702]: on Flights.
+                  - generic [ref=e703]:
+                    - generic [ref=e704]: Expires 17 Nov 25
+                    - generic [ref=e706]: View Details
+                - generic [ref=e709] [cursor=pointer]:
+                  - generic [ref=e713]:
+                    - paragraph [ref=e715]:
+                      - text: INTL FLIGHTS
+                      - generic [ref=e716]: T&C's Apply
+                    - paragraph [ref=e717]: "EPIC SAVINGS ON YOUR TRIPS:"
+                    - paragraph [ref=e719]: Up to 30% OFF* + Extra Savings on EMI
+                  - generic [ref=e722]: View Details
+              - generic [ref=e723]:
+                - generic [ref=e726] [cursor=pointer]:
+                  - generic [ref=e730]:
+                    - paragraph [ref=e732]:
+                      - text: INTL FLIGHTS
+                      - generic [ref=e733]: T&C's Apply
+                    - paragraph [ref=e734]: Get a FREE* Global eSIM by TrvlPass
+                    - paragraph [ref=e736]: on Booking an International Trip.
+                  - generic [ref=e739]: BOOK NOW
+                - generic [ref=e742] [cursor=pointer]:
+                  - generic [ref=e746]:
+                    - paragraph [ref=e748]:
+                      - text: INTL FLIGHTS
+                      - generic [ref=e749]: T&C's Apply
+                    - paragraph [ref=e750]: Fly with Gulf Air
+                    - paragraph [ref=e752]: and explore Europe!
+                  - generic [ref=e755]: BOOK NOW
+              - generic [ref=e756]:
+                - generic [ref=e759] [cursor=pointer]:
+                  - generic [ref=e763]:
+                    - paragraph [ref=e765]:
+                      - text: HOLIDAYS
+                      - generic [ref=e766]: T&C's Apply
+                    - paragraph [ref=e767]: Announcing Exclusive Direct Flights to Phu Quoc.
+                    - paragraph [ref=e769]: Book holiday packages starting at ₹49,999*. No visa required.
+                  - generic [ref=e772]: Book Now
+                - generic [ref=e775] [cursor=pointer]:
+                  - generic [ref=e779]:
+                    - paragraph [ref=e781]:
+                      - text: HOLIDAYS
+                      - generic [ref=e782]: T&C's Apply
+                    - paragraph [ref=e783]: "#EldersFirst Travel Experiences are Here!"
+                    - paragraph [ref=e785]: Explore senior-friendly packages with on-trip medical support & more.
+                  - generic [ref=e788]: Book Now
+              - generic [ref=e789]:
+                - generic [ref=e792] [cursor=pointer]:
+                  - generic [ref=e796]:
+                    - paragraph [ref=e798]:
+                      - text: RAILS
+                      - generic [ref=e799]: T&C's Apply
+                    - paragraph [ref=e800]: YEAR-END TRAIN BOOKINGS OPEN
+                    - paragraph [ref=e802]: Book by paying 25% of the fare* with our Seat Lock feature!
+                  - generic [ref=e805]: BOOK NOW
+                - generic [ref=e808] [cursor=pointer]:
+                  - generic [ref=e812]:
+                    - paragraph [ref=e814]:
+                      - text: INTL FLIGHTS
+                      - generic [ref=e815]: T&C's Apply
+                    - paragraph [ref=e816]: "Luggage Partner: Grab Up to 70% OFF*"
+                    - paragraph [ref=e818]: on Skybags.
+                  - generic [ref=e821]: BOOK NOW
+              - generic [ref=e822]:
+                - generic [ref=e825] [cursor=pointer]:
+                  - generic [ref=e829]:
+                    - paragraph [ref=e831]:
+                      - text: INTL FLIGHTS
+                      - generic [ref=e832]: T&C's Apply
+                    - paragraph [ref=e833]: "PERFECT STAYS FOR EVERY YOU:"
+                    - paragraph [ref=e835]: Pick from 45+ Hotel Brands by Accor at over 5,700 destinations
+                  - generic [ref=e838]: BOOK NOW
+                - generic [ref=e841] [cursor=pointer]:
+                  - generic [ref=e845]:
+                    - paragraph [ref=e847]:
+                      - text: INTL FLIGHTS
+                      - generic [ref=e848]: T&C's Apply
+                    - paragraph [ref=e849]: Travel All Around the World with Up to 25% OFF*
+                    - paragraph [ref=e851]: on Flights and Hotels.
+                  - generic [ref=e854]: Book Now
+              - generic [ref=e855]:
+                - generic [ref=e858] [cursor=pointer]:
+                  - generic [ref=e862]:
+                    - paragraph [ref=e864]:
+                      - text: INTL FLIGHTS
+                      - generic [ref=e865]: T&C's Apply
+                    - paragraph [ref=e866]: Grab Up to 35% OFF* on
+                    - paragraph [ref=e868]: domestic + international flights, hotels & holiday packages for a memorable trip!
+                  - generic [ref=e871]: View Details
+                - generic [ref=e874] [cursor=pointer]:
+                  - generic [ref=e878]:
+                    - paragraph [ref=e880]:
+                      - text: HOLIDAYS
+                      - generic [ref=e881]: T&C's Apply
+                    - paragraph [ref=e882]: Connect with Your Spiritual Roots.
+                    - paragraph [ref=e884]: Explore MyPilgrimage Packages & embark on India’s sacred journeys.
+                  - generic [ref=e887]: Book Now
+              - generic [ref=e888]:
+                - generic [ref=e891] [cursor=pointer]:
+                  - generic [ref=e895]:
+                    - paragraph [ref=e897]:
+                      - text: INTL FLIGHTS
+                      - generic [ref=e898]: T&C's Apply
+                    - paragraph [ref=e899]: Get Up to 35% OFF* + Interest-free EMI
+                    - paragraph [ref=e901]: on flights, hotels & holiday packages for your next refreshing break.
+                  - generic [ref=e904]: Book Now
+                - generic [ref=e907] [cursor=pointer]:
+                  - generic [ref=e911]:
+                    - paragraph [ref=e913]:
+                      - text: DOM HOTELS
+                      - generic [ref=e914]: T&C's Apply
+                    - paragraph [ref=e915]: Grab upto 40% OFF* at Oyo Hotels
+                    - paragraph [ref=e917]: on select properties!
+                  - generic [ref=e920]: BOOK NOW
+              - generic [ref=e921]:
+                - generic [ref=e924] [cursor=pointer]:
+                  - generic [ref=e928]:
+                    - paragraph [ref=e930]:
+                      - generic [ref=e931]: T&C's Apply
+                    - paragraph [ref=e932]: "NEW: Zero Markup Single Currency Forex Card!"
+                    - paragraph [ref=e934]: Zero cross-currency fees | FREE ATM withdrawals | Same-day delivery
+                  - generic [ref=e937]: Explore Now
+                - generic [ref=e940] [cursor=pointer]:
+                  - generic [ref=e944]:
+                    - paragraph [ref=e946]:
+                      - text: INTL FLIGHTS
+                      - generic [ref=e947]: T&C's Apply
+                    - paragraph [ref=e948]: UNLOCK BIG SAVINGS ON YOUR NEXT TRIP
+                    - paragraph [ref=e950]: with up to 15% Instant discount on flights.
+                  - generic [ref=e952]:
+                    - generic [ref=e953]: "Code: MMTAUDC"
+                    - generic [ref=e954]: View Details
+              - generic [ref=e955]:
+                - generic [ref=e958] [cursor=pointer]:
+                  - generic [ref=e962]:
+                    - paragraph [ref=e964]:
+                      - text: CABS
+                      - generic [ref=e965]: T&C's Apply
+                    - paragraph [ref=e966]: Your Outstation Cabs Made More Comfortable
+                    - paragraph [ref=e968]: with New Features!
+                  - generic [ref=e971]: BOOK NOW
+                - generic [ref=e974] [cursor=pointer]:
+                  - generic [ref=e978]:
+                    - paragraph [ref=e980]:
+                      - text: ACTIVITIES
+                      - generic [ref=e981]: T&C's Apply
+                    - paragraph [ref=e982]: Get up to 25% off* on tours & attractions.
+                    - paragraph [ref=e984]: "Code: WELCOME"
+                  - generic [ref=e987]: Book Now
+              - generic [ref=e988]:
+                - generic [ref=e991] [cursor=pointer]:
+                  - generic [ref=e995]:
+                    - paragraph [ref=e997]:
+                      - text: BUS
+                      - generic [ref=e998]: T&C's Apply
+                    - paragraph [ref=e999]: FLAT 10% OFF* on Primo Bus Bookings
+                    - paragraph [ref=e1001]: "Code: PRIMODAY"
+                  - generic [ref=e1004]: BOOK NOW
+                - generic [ref=e1007] [cursor=pointer]:
+                  - generic [ref=e1011]:
+                    - paragraph [ref=e1013]:
+                      - text: INTL FLIGHTS
+                      - generic [ref=e1014]: T&C's Apply
+                    - paragraph [ref=e1015]: Up to 25% OFF* + INTEREST-FREE* EMI
+                    - paragraph [ref=e1017]: on flights, hotels & holiday packages.
+                  - generic [ref=e1020]: View Details
+              - generic [ref=e1021]:
+                - generic [ref=e1024] [cursor=pointer]:
+                  - generic [ref=e1028]:
+                    - paragraph [ref=e1030]:
+                      - text: DOM FLIGHTS
+                      - generic [ref=e1031]: T&C's Apply
+                    - paragraph [ref=e1032]: Grab FLAT 12% OFF*
+                    - paragraph [ref=e1034]: on Domestic Flights for your First Booking.
+                  - generic [ref=e1036]:
+                    - generic [ref=e1037]: "Code: WELCOMEMMT"
+                    - generic [ref=e1038]: Book Now
+                - generic [ref=e1041] [cursor=pointer]:
+                  - generic [ref=e1045]:
+                    - paragraph [ref=e1047]:
+                      - text: INTL HOTELS
+                      - generic [ref=e1048]: T&C's Apply
+                    - paragraph [ref=e1049]: FLAT 15% OFF*
+                    - paragraph [ref=e1051]: on International Hotels!
+                  - generic [ref=e1054]: Book Now
+              - generic [ref=e1055]:
+                - generic [ref=e1058] [cursor=pointer]:
+                  - generic [ref=e1062]:
+                    - paragraph [ref=e1064]:
+                      - text: DOM FLIGHTS
+                      - generic [ref=e1065]: T&C's Apply
+                    - paragraph [ref=e1066]: Travel Across the Country with Up to 15% OFF*
+                    - paragraph [ref=e1068]: on Domestic Flights & Hotels.
+                  - generic [ref=e1071]: Book Now
+                - generic [ref=e1074] [cursor=pointer]:
+                  - generic [ref=e1078]:
+                    - paragraph [ref=e1080]:
+                      - text: DOM FLIGHTS
+                      - generic [ref=e1081]: T&C's Apply
+                    - paragraph [ref=e1082]: "WITH VISA SIGNATURE CREDIT CARDS:"
+                    - paragraph [ref=e1084]: Enjoy Exclusive Benefits
+                  - generic [ref=e1086]:
+                    - generic [ref=e1087]: "Code: VISASIGNATURE"
+                    - generic [ref=e1088]: View Details
+              - generic [ref=e1089]:
+                - generic [ref=e1092] [cursor=pointer]:
+                  - generic [ref=e1096]:
+                    - paragraph [ref=e1098]:
+                      - text: DOM FLIGHTS
+                      - generic [ref=e1099]: T&C's Apply
+                    - paragraph [ref=e1100]: Make Your Way to the Sunburn Festival
+                    - paragraph [ref=e1102]: with Up to 25% OFF* on Flights and Stays.
+                  - generic [ref=e1104]:
+                    - generic [ref=e1105]: "Code: MMTSUNBURN"
+                    - generic [ref=e1106]: BOOK TICKETS
+                - generic [ref=e1109] [cursor=pointer]:
+                  - generic [ref=e1113]:
+                    - paragraph [ref=e1115]:
+                      - text: DOM FLIGHTS
+                      - generic [ref=e1116]: T&C's Apply
+                    - paragraph [ref=e1117]: Meals for Your Flights @ up to 20% Lower Prices!
+                    - paragraph [ref=e1119]: Now book your meal in advance & save BIG bucks on your journey.
+                  - generic [ref=e1122]: Book Now
+              - generic [ref=e1123]:
+                - generic [ref=e1126] [cursor=pointer]:
+                  - generic [ref=e1130]:
+                    - paragraph [ref=e1132]:
+                      - generic [ref=e1133]: T&C's Apply
+                    - paragraph [ref=e1134]: "NEW: Lowest Forex Exchange Rates Guaranteed*."
+                    - paragraph [ref=e1136]: We’ll pay you 2X the differential amount if you find a cheaper rate online.
+                  - generic [ref=e1139]: Explore Now
+                - generic [ref=e1142] [cursor=pointer]:
+                  - generic [ref=e1146]:
+                    - paragraph [ref=e1148]:
+                      - generic [ref=e1149]: T&C's Apply
+                    - paragraph [ref=e1150]: "AVAIL NOW: Same-Day Doorstep Delivery of Forex!"
+                    - paragraph [ref=e1152]: Valid for Multicurrency Forex Card and foreign currency notes.
+                  - generic [ref=e1155]: Explore Now
+              - generic [ref=e1156]:
+                - generic [ref=e1159] [cursor=pointer]:
+                  - generic [ref=e1163]:
+                    - paragraph [ref=e1165]:
+                      - text: BUS
+                      - generic [ref=e1166]: T&C's Apply
+                    - paragraph [ref=e1167]: "MMTBLACK SPECIAL: FLAT ₹150 OFF*"
+                    - paragraph [ref=e1169]: on Bus Tickets.
+                  - generic [ref=e1171]:
+                    - generic [ref=e1172]: "Code: MMTBLACK"
+                    - generic [ref=e1173]: BOOK NOW
+                - generic [ref=e1176] [cursor=pointer]:
+                  - generic [ref=e1180]:
+                    - paragraph [ref=e1182]:
+                      - text: INTL FLIGHTS
+                      - generic [ref=e1183]: T&C's Apply
+                    - paragraph [ref=e1184]: "DON’T MISS: Up to ₹5000 OFF*"
+                    - paragraph [ref=e1186]: on Flights to/via Singapore Changi Airport.
+                  - generic [ref=e1189]: Book Now
+              - generic [ref=e1190]:
+                - generic [ref=e1193] [cursor=pointer]:
+                  - generic [ref=e1197]:
+                    - paragraph [ref=e1199]:
+                      - text: CABS
+                      - generic [ref=e1200]: T&C's Apply
+                    - paragraph [ref=e1201]: Explore Top Routes for Outstation Cabs
+                    - paragraph [ref=e1203]: Starting @ ₹10/km* & book reliable journeys with us!
+                  - generic [ref=e1206]: BOOK NOW
+                - generic [ref=e1209] [cursor=pointer]:
+                  - generic [ref=e1213]:
+                    - paragraph [ref=e1215]:
+                      - text: RAILS
+                      - generic [ref=e1216]: T&C's Apply
+                    - paragraph [ref=e1217]: Aadhaar-based Authentication on IRCTC’s Platform
+                    - paragraph [ref=e1219]: Now Mandatory for Tatkal Train Bookings.
+                  - generic [ref=e1222]: BOOK NOW
+              - generic [ref=e1223]:
+                - generic [ref=e1226] [cursor=pointer]:
+                  - generic [ref=e1230]:
+                    - paragraph [ref=e1232]:
+                      - text: BUS
+                      - generic [ref=e1233]: T&C's Apply
+                    - paragraph [ref=e1234]: "FLASH DEAL: FLAT ₹100 OFF* on Bus Bookings"
+                    - paragraph [ref=e1236]: on Buses
+                  - generic [ref=e1238]:
+                    - generic [ref=e1239]: "Code: FLASH100"
+                    - generic [ref=e1240]: BOOK NOW
+                - generic [ref=e1243] [cursor=pointer]:
+                  - generic [ref=e1247]:
+                    - paragraph [ref=e1249]:
+                      - text: RAILS
+                      - generic [ref=e1250]: T&C's Apply
+                    - paragraph [ref=e1251]: "INTRODUCING: Seat Availability Forecast"
+                    - paragraph [ref=e1253]: and Sold-out Alerts for train bookings.
+                  - generic [ref=e1256]: BOOK NOW
+              - generic [ref=e1257]:
+                - generic [ref=e1260] [cursor=pointer]:
+                  - generic [ref=e1264]:
+                    - paragraph [ref=e1266]:
+                      - text: INTL FLIGHTS
+                      - generic [ref=e1267]: T&C's Apply
+                    - paragraph [ref=e1268]: "For Worry-free Travel: Grab Up to 30% OFF*"
+                    - paragraph [ref=e1270]: + 3- & 6-months interest-free EMI on flights, stays and holiday packages!
+                  - generic [ref=e1273]: Book Now
+                - generic [ref=e1276] [cursor=pointer]:
+                  - generic [ref=e1280]:
+                    - paragraph [ref=e1282]:
+                      - text: BUS
+                      - generic [ref=e1283]: T&C's Apply
+                    - paragraph [ref=e1284]: Grab FLAT 8% OFF* on Buses
+                    - paragraph [ref=e1286]: from Delhi, Uttar Pradesh & more
+                  - generic [ref=e1288]:
+                    - generic [ref=e1289]: "Code: MMTNORTH"
+                    - generic [ref=e1290]: BOOK NOW
+              - generic [ref=e1291]:
+                - generic [ref=e1294] [cursor=pointer]:
+                  - generic [ref=e1298]:
+                    - paragraph [ref=e1300]:
+                      - text: INTL FLIGHTS
+                      - generic [ref=e1301]: T&C's Apply
+                    - paragraph [ref=e1302]: Save Big on Your Next Getaway with Up to 15% OFF*
+                    - paragraph [ref=e1304]: on Flights, Hotels in India & Buses.
+                  - generic [ref=e1307]: View Details
+                - generic [ref=e1310] [cursor=pointer]:
+                  - generic [ref=e1314]:
+                    - paragraph [ref=e1316]:
+                      - text: BUS
+                      - generic [ref=e1317]: T&C's Apply
+                    - paragraph [ref=e1318]: Grab FLAT 8% OFF* on Buses
+                    - paragraph [ref=e1320]: Karnataka, Andhra Pradesh & more
+                  - generic [ref=e1322]:
+                    - generic [ref=e1323]: "Code: MMTSOUTH"
+                    - generic [ref=e1324]: BOOK NOW
+              - generic [ref=e1325]:
+                - generic [ref=e1328] [cursor=pointer]:
+                  - generic [ref=e1332]:
+                    - paragraph [ref=e1334]:
+                      - text: INTL FLIGHTS
+                      - generic [ref=e1335]: T&C's Apply
+                    - paragraph [ref=e1336]: Avail Interest-free EMI* + Up to 35% OFF*
+                    - paragraph [ref=e1338]: on flights, hotels & holiday packages in India & abroad.
+                  - generic [ref=e1341]: Book Now
+                - generic [ref=e1344] [cursor=pointer]:
+                  - generic [ref=e1348]:
+                    - paragraph [ref=e1350]:
+                      - text: INTL FLIGHTS
+                      - generic [ref=e1351]: T&C's Apply
+                    - paragraph [ref=e1352]: Grab up to 15% OFF*
+                    - paragraph [ref=e1354]: on domestic & international flights + hotels, outstation cabs & buses.
+                  - generic [ref=e1355]:
+                    - generic [ref=e1356]: Offer ends in 12h:48m
+                    - generic [ref=e1358]: View Details
+              - generic [ref=e1359]:
+                - generic [ref=e1362] [cursor=pointer]:
+                  - generic [ref=e1366]:
+                    - paragraph [ref=e1368]:
+                      - text: RAILS
+                      - generic [ref=e1369]: T&C's Apply
+                    - paragraph [ref=e1370]: Get a Confirmed Ticket or a 3x Refund
+                    - paragraph [ref=e1372]: with our Alternate Trip Plan Feature
+                  - generic [ref=e1375]: Know More
+                - generic [ref=e1378] [cursor=pointer]:
+                  - generic [ref=e1382]:
+                    - paragraph [ref=e1384]:
+                      - text: INTL FLIGHTS
+                      - generic [ref=e1385]: T&C's Apply
+                    - paragraph [ref=e1386]: "Fly-tastic Deal for You: Get Additional ₹200 OFF*"
+                    - paragraph [ref=e1388]: on Flights.
+                  - generic [ref=e1391]: Book Now
+              - generic [ref=e1392]:
+                - generic [ref=e1395] [cursor=pointer]:
+                  - generic [ref=e1399]:
+                    - paragraph [ref=e1401]:
+                      - text: INTL FLIGHTS
+                      - generic [ref=e1402]: T&C's Apply
+                    - paragraph [ref=e1403]: Save Big on Festive Getaways
+                    - paragraph [ref=e1405]: with Up to 15% OFF* on Flights, Hotels, Buses & Cabs.
+                  - generic [ref=e1408]: View Details
+                - generic [ref=e1411] [cursor=pointer]:
+                  - generic [ref=e1415]:
+                    - paragraph [ref=e1417]:
+                      - text: INTL HOTELS
+                      - generic [ref=e1418]: T&C's Apply
+                    - paragraph [ref=e1419]: FLAT 15% OFF*
+                    - paragraph [ref=e1421]: Private Villas & Homestays with up to 30% OFF* on your stay
+                  - generic [ref=e1424]: Book Now
+              - generic [ref=e1425]:
+                - generic [ref=e1428] [cursor=pointer]:
+                  - generic [ref=e1432]:
+                    - paragraph [ref=e1434]:
+                      - text: BUS
+                      - generic [ref=e1435]: T&C's Apply
+                    - paragraph [ref=e1436]: "#TicketsToHappiness: Grab Up to 10% OFF* on Bus Bo..."
+                    - paragraph [ref=e1438]: Hop aboard & save BIG.
+                  - generic [ref=e1440]:
+                    - generic [ref=e1441]: "Code: MEGABUS"
+                    - generic [ref=e1442]: BOOK NOW
+                - generic [ref=e1445] [cursor=pointer]:
+                  - generic [ref=e1449]:
+                    - paragraph [ref=e1451]:
+                      - text: RAILS
+                      - generic [ref=e1452]: T&C's Apply
+                    - paragraph [ref=e1453]: "For Train Bookings: FLAT ₹40 OFF*"
+                    - paragraph [ref=e1455]: on AC Class Tickets
+                  - generic [ref=e1457]:
+                    - generic [ref=e1458]: "Code: MMTALWAYS"
+                    - generic [ref=e1459]: BOOK NOW
+              - generic [ref=e1460]:
+                - generic [ref=e1463] [cursor=pointer]:
+                  - generic [ref=e1467]:
+                    - paragraph [ref=e1469]:
+                      - text: CABS
+                      - generic [ref=e1470]: T&C's Apply
+                    - paragraph [ref=e1471]: Introducing Ride Guarantee on Airport Cabs
+                    - paragraph [ref=e1473]: Get guaranteed on-time cabs or a full refund!
+                  - generic [ref=e1476]: BOOK NOW
+                - generic [ref=e1479] [cursor=pointer]:
+                  - generic [ref=e1483]:
+                    - paragraph [ref=e1485]:
+                      - text: INTL FLIGHTS
+                      - generic [ref=e1486]: T&C's Apply
+                    - paragraph [ref=e1487]: Sale by Malaysia Airlines
+                    - paragraph [ref=e1489]: with up to 55% OFF* on select* flights.
+                  - generic [ref=e1492]: Explore Now
+              - generic [ref=e1493]:
+                - generic [ref=e1496] [cursor=pointer]:
+                  - generic [ref=e1500]:
+                    - paragraph [ref=e1502]:
+                      - text: INTL FLIGHTS
+                      - generic [ref=e1503]: T&C's Apply
+                    - paragraph [ref=e1504]: Get Live Assistance from Travel Experts
+                    - paragraph [ref=e1506]: for international flight bookings. Call us @ 0124 4781869.
+                  - generic [ref=e1509]: Explore Now
+                - generic [ref=e1512] [cursor=pointer]:
+                  - generic [ref=e1516]:
+                    - paragraph [ref=e1518]:
+                      - text: DOM FLIGHTS
+                      - generic [ref=e1519]: T&C's Apply
+                    - paragraph [ref=e1520]: "SAVE EXTRA ON YOUR TRIPS:"
+                    - paragraph [ref=e1522]: Earn FLAT ₹500* myCash on Rolling Loud India ticket bookings with District
+                  - generic [ref=e1524]:
+                    - generic [ref=e1525]: "Code: MMTRL"
+                    - generic [ref=e1526]: BOOK TICKETS
+              - generic [ref=e1527]:
+                - generic [ref=e1530] [cursor=pointer]:
+                  - generic [ref=e1534]:
+                    - paragraph [ref=e1536]:
+                      - text: CABS
+                      - generic [ref=e1537]: T&C's Apply
+                    - paragraph [ref=e1538]: Book Hourly Rental Cabs with Us
+                    - paragraph [ref=e1540]: and Enjoy No Surge Pricing, Flexibility, Customizable Packages & more.
+                  - generic [ref=e1543]: BOOK NOW
+                - generic [ref=e1546] [cursor=pointer]:
+                  - generic [ref=e1550]:
+                    - paragraph [ref=e1552]:
+                      - generic [ref=e1553]: T&C's Apply
+                    - paragraph [ref=e1554]: "NEW: Sell Your Extra Foreign Currency Notes!"
+                    - paragraph [ref=e1556]: Avail best market rates, doorstep pick up & more benefits.
+                  - generic [ref=e1559]: Explore Now
+              - generic [ref=e1560]:
+                - generic [ref=e1563] [cursor=pointer]:
+                  - generic [ref=e1567]:
+                    - paragraph [ref=e1569]:
+                      - text: INTL FLIGHTS
+                      - generic [ref=e1570]: T&C's Apply
+                    - paragraph [ref=e1571]: Special Offer on Baggage for Students
+                    - paragraph [ref=e1573]: by Virgin Atlantic!
+                  - generic [ref=e1576]: Book Now
+                - generic [ref=e1579] [cursor=pointer]:
+                  - generic [ref=e1583]:
+                    - paragraph [ref=e1585]:
+                      - text: INTL FLIGHTS
+                      - generic [ref=e1586]: T&C's Apply
+                    - paragraph [ref=e1587]: "Live Now: Sale by Malaysia Airlines."
+                    - paragraph [ref=e1589]: with up to 20% OFF* on flight fares.
+                  - generic [ref=e1592]: Explore Now
+              - generic [ref=e1593]:
+                - generic [ref=e1596] [cursor=pointer]:
+                  - generic [ref=e1600]:
+                    - paragraph [ref=e1602]:
+                      - text: INTL FLIGHTS
+                      - generic [ref=e1603]: T&C's Apply
+                    - paragraph [ref=e1604]: Apply for MakeMyTrip ICICI Bank Credit Card Now.
+                    - paragraph [ref=e1606]: Enjoy 6%* extra savings, every time you travel.
+                  - generic [ref=e1609]: Book Now
+                - generic [ref=e1612] [cursor=pointer]:
+                  - generic [ref=e1616]:
+                    - paragraph [ref=e1618]:
+                      - text: INTL FLIGHTS
+                      - generic [ref=e1619]: T&C's Apply
+                    - paragraph [ref=e1620]: "Epic Deals for You:"
+                    - paragraph [ref=e1622]: Grab Up to 15% OFF* on Flights & Hotels.
+                  - generic [ref=e1625]: View Details
+              - generic [ref=e1626]:
+                - generic [ref=e1629] [cursor=pointer]:
+                  - generic [ref=e1633]:
+                    - paragraph [ref=e1635]:
+                      - text: INTL FLIGHTS
+                      - generic [ref=e1636]: T&C's Apply
+                    - paragraph [ref=e1637]: "LIVE: Flight Sale by SriLankan Airlines"
+                    - paragraph [ref=e1639]: with up to 5% OFF* on fares.
+                  - generic [ref=e1642]: Book Now
+                - generic [ref=e1645] [cursor=pointer]:
+                  - generic [ref=e1649]:
+                    - paragraph [ref=e1651]:
+                      - text: DOM FLIGHTS
+                      - generic [ref=e1652]: T&C's Apply
+                    - paragraph [ref=e1653]: "Fly-tastic Deal for You:"
+                    - paragraph [ref=e1655]: Grab FLAT 12% OFF* on Domestic Flights.
+                  - generic [ref=e1658]: Book Now
+              - generic [ref=e1659]:
+                - generic [ref=e1662] [cursor=pointer]:
+                  - generic [ref=e1666]:
+                    - paragraph [ref=e1668]:
+                      - text: DOM FLIGHTS
+                      - generic [ref=e1669]: T&C's Apply
+                    - paragraph [ref=e1670]: Get Set for the Post Malone Experience with
+                    - paragraph [ref=e1672]: Up to 25% OFF* on Flights, Hotels & Homestays.
+                  - generic [ref=e1674]:
+                    - generic [ref=e1675]: "Code: MMTCIRCLES"
+                    - generic [ref=e1676]: BOOK TICKETS
+                - generic [ref=e1679] [cursor=pointer]:
+                  - generic [ref=e1683]:
+                    - paragraph [ref=e1685]:
+                      - text: DOM FLIGHTS
+                      - generic [ref=e1686]: T&C's Apply
+                    - paragraph [ref=e1687]: Get Ready to Experience Calvin Harris Live
+                    - paragraph [ref=e1689]: with Up to 25% OFF* on Flights, Hotels & Homestays.
+                  - generic [ref=e1691]:
+                    - generic [ref=e1692]: "Code: MMTHARRIS"
+                    - generic [ref=e1693]: BOOK TICKETS
+              - generic [ref=e1694]:
+                - generic [ref=e1697] [cursor=pointer]:
+                  - generic [ref=e1701]:
+                    - paragraph [ref=e1703]:
+                      - text: DOM FLIGHTS
+                      - generic [ref=e1704]: T&C's Apply
+                    - paragraph [ref=e1705]: "LAUNCHED: New Direct Flights by IndiGo"
+                    - paragraph [ref=e1707]: connecting Mumbai & Delhi to Athens.
+                  - generic [ref=e1710]: Book Now
+                - generic [ref=e1713] [cursor=pointer]:
+                  - generic [ref=e1717]:
+                    - paragraph [ref=e1719]:
+                      - text: INTL FLIGHTS
+                      - generic [ref=e1720]: T&C's Apply
+                    - paragraph [ref=e1721]: Avail Interest FREE* EMI + Up to 15% OFF*
+                    - paragraph [ref=e1723]: on flights, stays & holiday packages for your trips in India & abroad!
+                  - generic [ref=e1726]: Book Now
+              - generic [ref=e1727]:
+                - generic [ref=e1730] [cursor=pointer]:
+                  - generic [ref=e1734]:
+                    - paragraph [ref=e1736]:
+                      - text: INTL FLIGHTS
+                      - generic [ref=e1737]: T&C's Apply
+                    - paragraph [ref=e1738]: "LIVE NOW: Sale by Malaysia Airlines!"
+                    - paragraph [ref=e1740]: Up to 50% OFF* on business class fares, on select* flights.
+                  - generic [ref=e1743]: Explore Now
+                - generic [ref=e1746] [cursor=pointer]:
+                  - generic [ref=e1750]:
+                    - paragraph [ref=e1752]:
+                      - text: INTL FLIGHTS
+                      - generic [ref=e1753]: T&C's Apply
+                    - paragraph [ref=e1754]: "LIVE NOW: Sale by AirAsia"
+                    - paragraph [ref=e1756]: with flights starting @ ₹15,774*
+                  - generic [ref=e1759]: Book Now
+              - generic [ref=e1760]:
+                - generic [ref=e1763] [cursor=pointer]:
+                  - generic [ref=e1767]:
+                    - paragraph [ref=e1769]:
+                      - text: INTL FLIGHTS
+                      - generic [ref=e1770]: T&C's Apply
+                    - paragraph [ref=e1771]: Travel with VietJet Air
+                    - paragraph [ref=e1773]: Thailand & Vietnam.
+                  - generic [ref=e1776]: Explore Now
+                - generic [ref=e1779] [cursor=pointer]:
+                  - generic [ref=e1783]:
+                    - paragraph [ref=e1785]:
+                      - text: INTL FLIGHTS
+                      - generic [ref=e1786]: T&C's Apply
+                    - paragraph [ref=e1787]: "LAUNCHED: New Flights by Malaysia Airlines"
+                    - paragraph [ref=e1789]: to Krabi, Siem Reap & Cebu.
+                  - generic [ref=e1792]: Explore Now
+              - generic [ref=e1793]:
+                - generic [ref=e1796] [cursor=pointer]:
+                  - generic [ref=e1800]:
+                    - paragraph [ref=e1802]:
+                      - text: INTL FLIGHTS
+                      - generic [ref=e1803]: T&C's Apply
+                    - paragraph [ref=e1804]: "LIVE NOW: Sale by Air India"
+                    - paragraph [ref=e1806]: with FLAT 15% OFF* on business class bookings.
+                  - generic [ref=e1809]: Book Now
+                - generic [ref=e1812] [cursor=pointer]:
+                  - generic [ref=e1816]:
+                    - paragraph [ref=e1818]:
+                      - text: INTL HOTELS
+                      - generic [ref=e1819]: T&C's Apply
+                    - paragraph [ref=e1820]: Grab upto 15% OFF* on International Hotels
+                    - paragraph [ref=e1822]: and book a comfy stay with big savings!
+                  - generic [ref=e1825]: View Details
+              - generic [ref=e1826]:
+                - generic [ref=e1829] [cursor=pointer]:
+                  - generic [ref=e1833]:
+                    - paragraph [ref=e1835]:
+                      - text: INTL FLIGHTS
+                      - generic [ref=e1836]: T&C's Apply
+                    - paragraph [ref=e1837]: Grab FLAT 8% OFF* on International Flights
+                    - paragraph [ref=e1839]: and save BIG on your next international trip!
+                  - generic [ref=e1842]: View Details
+                - generic [ref=e1845] [cursor=pointer]:
+                  - generic [ref=e1849]:
+                    - paragraph [ref=e1851]:
+                      - text: INTL HOTELS
+                      - generic [ref=e1852]: T&C's Apply
+                    - paragraph [ref=e1853]: Grab Upto 15% OFF* on 3, 4 & 5-Star Stays
+                    - paragraph [ref=e1855]: for your next international trip.
+                  - generic [ref=e1857]:
+                    - generic [ref=e1858]: "Code: ICICILUXURYINT"
+                    - generic [ref=e1859]: View Details
+              - generic [ref=e1860]:
+                - generic [ref=e1863] [cursor=pointer]:
+                  - generic [ref=e1867]:
+                    - paragraph [ref=e1869]:
+                      - text: INTL FLIGHTS
+                      - generic [ref=e1870]: T&C's Apply
+                    - paragraph [ref=e1871]: Grab FLAT 20% OFF* on Business Class for Int’l Fli...
+                    - paragraph [ref=e1873]: and save BIG on your next trip!
+                  - generic [ref=e1876]: View Details
+                - generic [ref=e1879] [cursor=pointer]:
+                  - generic [ref=e1883]:
+                    - paragraph [ref=e1885]:
+                      - text: DOM FLIGHTS
+                      - generic [ref=e1886]: T&C's Apply
+                    - paragraph [ref=e1887]: "Grab NOW: Upto 12% Instant Discount"
+                    - paragraph [ref=e1889]: Valid on ICICI Bank Credit Cards and Credit Cards EMI.
+                  - generic [ref=e1890]:
+                    - generic [ref=e1891]: Offer starts on 17 Nov 2025
+                    - generic [ref=e1892]:
+                      - generic [ref=e1893]: "Code: FLYMON"
+                      - generic [ref=e1894]: View Details
+              - generic [ref=e1895]:
+                - generic [ref=e1898] [cursor=pointer]:
+                  - generic [ref=e1902]:
+                    - paragraph [ref=e1904]:
+                      - text: DOM HOTELS
+                      - generic [ref=e1905]: T&C's Apply
+                    - paragraph [ref=e1906]: Grab Upto 15% OFF on 3, 4 & 5-Star Stays in India
+                    - paragraph [ref=e1908]: "& treat yourself to a refreshing, luxurious break."
+                  - generic [ref=e1910]:
+                    - generic [ref=e1911]: "Code: ICICILUXURY"
+                    - generic [ref=e1912]: View Details
+                - generic [ref=e1915] [cursor=pointer]:
+                  - generic [ref=e1919]:
+                    - paragraph [ref=e1921]:
+                      - text: DOM FLIGHTS
+                      - generic [ref=e1922]: T&C's Apply
+                    - paragraph [ref=e1923]: "For You: Group Booking Benefits on Flights"
+                    - paragraph [ref=e1925]: in India! Book 9+ flight tickets together & save more.
+                  - generic [ref=e1928]: Book Now
+              - generic [ref=e1929]:
+                - generic [ref=e1932] [cursor=pointer]:
+                  - generic [ref=e1936]:
+                    - paragraph [ref=e1938]:
+                      - text: INTL FLIGHTS
+                      - generic [ref=e1939]: T&C's Apply
+                    - paragraph [ref=e1940]: "Deals to Take You to Cloud 9:"
+                    - paragraph [ref=e1942]: Grab Up to 12% OFF* on flights.
+                  - generic [ref=e1945]: View Details
+                - generic [ref=e1948] [cursor=pointer]:
+                  - generic [ref=e1952]:
+                    - paragraph [ref=e1954]:
+                      - text: INTL FLIGHTS
+                      - generic [ref=e1955]: T&C's Apply
+                    - paragraph [ref=e1956]: "RIGHT HERE: Upto 10% Instant Discount"
+                    - paragraph [ref=e1958]: on International Flights!
+                  - generic [ref=e1959]:
+                    - generic [ref=e1960]: Offer starts on 17 Nov 2025
+                    - generic [ref=e1962]: View Details
+              - generic [ref=e1963]:
+                - generic [ref=e1966] [cursor=pointer]:
+                  - generic [ref=e1970]:
+                    - paragraph [ref=e1972]:
+                      - text: INTL FLIGHTS
+                      - generic [ref=e1973]: T&C's Apply
+                    - paragraph [ref=e1974]: BIG SAVINGS ON YOUR NEXT TRIP
+                    - paragraph [ref=e1976]: Grab Upto 10% OFF* on domestic and international flights.
+                  - generic [ref=e1979]: View Details
+                - generic [ref=e1982] [cursor=pointer]:
+                  - generic [ref=e1986]:
+                    - paragraph [ref=e1988]:
+                      - text: INTL FLIGHTS
+                      - generic [ref=e1989]: T&C's Apply
+                    - paragraph [ref=e1990]: Say Yay to All Travel Plans with FLAT 10% OFF*
+                    - paragraph [ref=e1992]: on domestic & international flights
+                  - generic [ref=e1993]:
+                    - generic [ref=e1994]: Offer starts on 18 Mar 2026
+                    - generic [ref=e1996]: View Details
+              - generic [ref=e1997]:
+                - generic [ref=e2000] [cursor=pointer]:
+                  - generic [ref=e2004]:
+                    - paragraph [ref=e2006]:
+                      - text: BUS
+                      - generic [ref=e2007]: T&C's Apply
+                    - paragraph [ref=e2008]: Save up to ₹250*
+                    - paragraph [ref=e2010]: with our Bus-Train Pass.
+                  - generic [ref=e2013]: BOOK NOW
+                - generic [ref=e2016] [cursor=pointer]:
+                  - generic [ref=e2020]:
+                    - paragraph [ref=e2022]:
+                      - text: INTL FLIGHTS
+                      - generic [ref=e2023]: T&C's Apply
+                    - paragraph [ref=e2024]: Grab up to 15% OFF*
+                    - paragraph [ref=e2026]: on flights, hotels, homestays & bus.
+                  - generic [ref=e2029]: View Details
+              - generic [ref=e2033] [cursor=pointer]:
+                - generic [ref=e2037]:
+                  - paragraph [ref=e2039]:
+                    - text: INTL FLIGHTS
+                    - generic [ref=e2040]: T&C's Apply
+                  - paragraph [ref=e2041]: "SAVE MORE, TRAVEL MORE:"
+                  - paragraph [ref=e2043]: Grab Up to 15% OFF* on flights, hotels, buses & outstation cabs
+                - generic [ref=e2044]:
+                  - generic [ref=e2045]: Offer starts in 12h:48m
+                  - generic [ref=e2047]: View Details
+            - button "Next" [ref=e2048] [cursor=pointer]
+        - generic [ref=e2050]:
+          - heading "Experience Flying with our Airline Partners" [level=2] [ref=e2051]
+          - generic [ref=e2052]:
+            - img [ref=e2054] [cursor=pointer]
+            - img [ref=e2056] [cursor=pointer]
+        - generic [ref=e2057]:
+          - paragraph [ref=e2059]: Flagship Hotel Stores on MakeMyTrip
+          - list [ref=e2061]:
+            - generic [ref=e2064] [cursor=pointer]: Wyndham Hotels & Resorts
+            - generic [ref=e2067] [cursor=pointer]: Sterling Hotels & Resorts
+            - generic [ref=e2070] [cursor=pointer]: The Ascott Limited
+            - generic [ref=e2073] [cursor=pointer]: Majestic Hotels
+        - generic [ref=e2076]:
+          - button "Previous" [ref=e2077] [cursor=pointer]
+          - generic [ref=e2079]:
+            - paragraph [ref=e2085] [cursor=pointer]: Check out our Indian Travel Trends Report. Our trends report 2023-24 is out now. Read on for top travel insights.
+            - paragraph [ref=e2091] [cursor=pointer]: Finding Indian Food just got easier! Use newly launched filters to find Indian food during International travel
+            - paragraph [ref=e2097] [cursor=pointer]:
+              - text: Planning to book an international flight?
+              - text: Check Travel Guidelines
+          - button "Next" [ref=e2103] [cursor=pointer]
+        - generic [ref=e2107] [cursor=pointer]:
+          - generic [ref=e2108]:
+            - img [ref=e2109]
+            - img [ref=e2111]
+          - img "Ads by MMT" [ref=e2112]
+        - generic [ref=e2114]:
+          - generic [ref=e2115]:
+            - generic [ref=e2118]:
+              - heading "Download App Now !" [level=3] [ref=e2119]
+              - paragraph [ref=e2120]: Use code WELCOMEMMT and get FLAT 12% OFF* on your first domestic flight booking
+            - generic [ref=e2122]:
+              - paragraph [ref=e2124]:
+                - img [ref=e2127]
+                - generic [ref=e2128]: +91 —
+              - textbox "Enter Mobile number" [ref=e2129]:
+                - /placeholder: "Enter Mobile number "
+              - button "GET APP LINK" [ref=e2130] [cursor=pointer]
+          - img "QR Scanner" [ref=e2139]
+        - generic [ref=e2140]:
+          - paragraph [ref=e2143]: Handpicked Collections for You
+          - generic [ref=e2145]:
+            - button "Previous" [ref=e2146] [cursor=pointer]
+            - generic [ref=e2148]:
+              - generic [ref=e2154] [cursor=pointer]:
+                - generic [ref=e2155]: Top 8
+                - paragraph [ref=e2156]: Stays in & Around Delhi for a Weekend Getaway
+              - generic [ref=e2162] [cursor=pointer]:
+                - generic [ref=e2163]: Top 8
+                - paragraph [ref=e2164]: Stays in & Around Mumbai for a Weekend Getaway
+              - generic [ref=e2170] [cursor=pointer]:
+                - generic [ref=e2171]: Top 9
+                - paragraph [ref=e2172]: Stays in & Around Bangalore for a Weekend Getaway
+              - generic [ref=e2178] [cursor=pointer]:
+                - generic [ref=e2179]: Top 11
+                - paragraph [ref=e2180]: Beach Destinations
+              - generic [ref=e2186] [cursor=pointer]:
+                - generic [ref=e2187]: Top 11
+                - paragraph [ref=e2188]: Weekend Getaways
+              - generic [ref=e2194] [cursor=pointer]:
+                - generic [ref=e2195]: Top 11
+                - paragraph [ref=e2196]: Hill Stations
+              - generic [ref=e2202] [cursor=pointer]:
+                - generic [ref=e2203]: Top 11
+                - paragraph [ref=e2204]: Adventure Destinations
+              - generic [ref=e2210] [cursor=pointer]:
+                - generic [ref=e2211]: Top 11
+                - paragraph [ref=e2212]: Heritage Destinations
+              - generic [ref=e2218] [cursor=pointer]:
+                - generic [ref=e2219]: Top 11
+                - paragraph [ref=e2220]: Pilgrimage Destinations
+              - generic [ref=e2226] [cursor=pointer]:
+                - generic [ref=e2227]: Top 11
+                - paragraph [ref=e2228]: Relaxation Destinations
+            - button "Next" [ref=e2229] [cursor=pointer]
+        - generic [ref=e2230]:
+          - paragraph [ref=e2233]: Unlock Lesser-Known Wonders of India
+          - generic [ref=e2235]:
+            - button "Previous" [ref=e2236] [cursor=pointer]
+            - generic [ref=e2238]:
+              - generic [ref=e2243] [cursor=pointer]:
+                - paragraph [ref=e2245]: Shimla's Best Kept Secret
+                - img "Shimla's Best Kept Secret" [ref=e2246]
+              - generic [ref=e2251] [cursor=pointer]:
+                - paragraph [ref=e2253]: Tamil Nadu's Charming Hill Town
+                - img "Tamil Nadu's Charming Hill Town" [ref=e2254]
+              - generic [ref=e2259] [cursor=pointer]:
+                - paragraph [ref=e2261]: Picturesque Gateway to Himalayas
+                - img "Picturesque Gateway to Himalayas" [ref=e2262]
+              - generic [ref=e2267] [cursor=pointer]:
+                - paragraph [ref=e2269]: Quaint Little Hill Station in Gujarat
+                - img "Quaint Little Hill Station in Gujarat" [ref=e2270]
+              - generic [ref=e2275] [cursor=pointer]:
+                - paragraph [ref=e2277]: A pleasant summer retreat and a snowy winter wonderland!
+                - img "A pleasant summer retreat and a snowy winter wonderland!" [ref=e2278]
+              - generic [ref=e2283] [cursor=pointer]:
+                - paragraph [ref=e2285]: Seaside Resort Village in West Bengal
+                - img "Seaside Resort Village in West Bengal" [ref=e2286]
+              - generic [ref=e2291] [cursor=pointer]:
+                - paragraph [ref=e2293]: Hidden Gem along Maharashtra's Coast
+                - img [ref=e2294]
+              - generic [ref=e2299] [cursor=pointer]:
+                - paragraph [ref=e2301]: Picture-Perfect Hill Station in Tamil Nadu
+                - img [ref=e2302]
+              - generic [ref=e2307] [cursor=pointer]:
+                - paragraph [ref=e2309]: Hill Retreat in Andhra Pradesh
+                - img [ref=e2310]
+              - generic [ref=e2315] [cursor=pointer]:
+                - paragraph [ref=e2317]: Nature Lover's Paradise in Gujarat
+                - img [ref=e2318]
+              - generic [ref=e2323] [cursor=pointer]:
+                - paragraph [ref=e2325]: Spiritual Coastal Town in Karnataka
+                - img [ref=e2326]
+              - generic [ref=e2331] [cursor=pointer]:
+                - paragraph [ref=e2333]: Queen of Satpura Pachmarhi
+                - img [ref=e2334]
+              - generic [ref=e2339] [cursor=pointer]:
+                - paragraph [ref=e2341]: A Town with Beaches and Hills!
+                - img [ref=e2342]
+              - generic [ref=e2347] [cursor=pointer]:
+                - paragraph [ref=e2349]: Known as the 'Goa of Malvan
+                - img [ref=e2350]
+              - generic [ref=e2355] [cursor=pointer]:
+                - paragraph [ref=e2357]: A Green Getaway in Karnataka
+                - img [ref=e2358]
+              - generic [ref=e2363] [cursor=pointer]:
+                - paragraph [ref=e2365]: Idyllic Hill Station in Kerala
+                - img [ref=e2366]
+              - generic [ref=e2371] [cursor=pointer]:
+                - paragraph [ref=e2373]: Wildlife Hotspot in Maharashtra
+                - img [ref=e2374]
+              - generic [ref=e2379] [cursor=pointer]:
+                - paragraph [ref=e2381]: Erstwhile Abode of Rulers in Andhra Pradesh
+                - img [ref=e2382]
+              - generic [ref=e2387] [cursor=pointer]:
+                - paragraph [ref=e2389]: Hidden Gem in the Sahyadri Ranges
+                - img [ref=e2390]
+              - generic [ref=e2395] [cursor=pointer]:
+                - paragraph [ref=e2397]: Striking Hill Resort near Shimla
+                - img [ref=e2398]
+              - generic [ref=e2403] [cursor=pointer]:
+                - paragraph [ref=e2405]: A Spiritual Getaway in Andhra Pradesh
+                - img [ref=e2406]
+              - generic [ref=e2411] [cursor=pointer]:
+                - paragraph [ref=e2413]: Ancient City in Tamil Nadu
+                - img [ref=e2414]
+              - generic [ref=e2419] [cursor=pointer]:
+                - paragraph [ref=e2421]: Beautiful Apple & Peach Orchards
+                - img [ref=e2422]
+            - button "Next" [ref=e2423] [cursor=pointer]
+  - contentinfo [ref=e2424]:
+    - generic [ref=e2426]:
+      - paragraph [ref=e2427]: MakeMyTrip
+      - list [ref=e2428]:
+        - listitem [ref=e2429]: About Us,
+        - listitem [ref=e2430]: Investor Relations,
+        - listitem [ref=e2431]: Careers,
+        - listitem [ref=e2432]: Sustainability,
+        - listitem [ref=e2433]: MMT Foundation,
+        - listitem [ref=e2434]: Legal Notices,
+        - listitem [ref=e2435]: CSR Policy & Committee,
+        - listitem [ref=e2436]: myBiz for Corporate Travel,
+        - listitem [ref=e2437]: myPartner - Travel Agent Portal,
+        - listitem [ref=e2438]: List your hotel,
+        - listitem [ref=e2439]: Partners- Redbus,
+        - listitem [ref=e2440]: Partners- Goibibo,
+        - listitem [ref=e2441]: Advertise with Us,
+        - listitem [ref=e2442]: Holiday-Franchise,
+        - listitem [ref=e2443]: Partners- BookMyForex,
+        - listitem [ref=e2444]: RedBus Ferry Malaysia,
+        - listitem [ref=e2445]: RedBus Ferry Singapore,
+        - listitem [ref=e2446]: redBus Vietnam,
+        - listitem [ref=e2447]: redBus Cambodia,
+        - listitem [ref=e2448]: redBus Columbia,
+        - listitem [ref=e2449]: redBus Peru,
+        - listitem [ref=e2450]: redBus Indonesia,
+        - listitem [ref=e2451]: Things to Do in Malaysia,
+        - listitem [ref=e2452]: Things to Do in Singapore
+      - paragraph [ref=e2453]: Quick Links
+      - list [ref=e2454]:
+        - listitem [ref=e2455]: Delhi Chennai Flights,
+        - listitem [ref=e2456]: Delhi Mumbai Flights,
+        - listitem [ref=e2457]: Delhi Goa Flights,
+        - listitem [ref=e2458]: Chennai Mumbai flights,
+        - listitem [ref=e2459]: Mumbai Hyderabad flights,
+        - listitem [ref=e2460]: Kolkata to Rupsi Flights,
+        - listitem [ref=e2461]: Rupsi to Guwahati Flights,
+        - listitem [ref=e2462]: Pasighat to Guwahati Flights,
+        - listitem [ref=e2463]: Delhi to Khajuraho Flights,
+        - listitem [ref=e2464]: Cochin to Agatti Island Flights,
+        - listitem [ref=e2465]: Hotels in Delhi,
+        - listitem [ref=e2466]: Hotels in Mumbai,
+        - listitem [ref=e2467]: Hotels In Goa,
+        - listitem [ref=e2468]: Hotels In Jaipur,
+        - listitem [ref=e2469]: Hotels In Ooty,
+        - listitem [ref=e2470]: Hotels In Udaipur,
+        - listitem [ref=e2471]: Hotels in Puri,
+        - listitem [ref=e2472]: Hotels In North Goa,
+        - listitem [ref=e2473]: Hotels In Rishikesh,
+        - listitem [ref=e2474]: Honeymoon Packages,
+        - listitem [ref=e2475]: Kerala Packages,
+        - listitem [ref=e2476]: Kashmir Packages,
+        - listitem [ref=e2477]: Ladakh Packages,
+        - listitem [ref=e2478]: Goa Packages,
+        - listitem [ref=e2479]: Thailand Packages,
+        - listitem [ref=e2480]: Sri Lanka Visa,
+        - listitem [ref=e2481]: Thailand Visa,
+        - listitem [ref=e2482]: Explore Goa,
+        - listitem [ref=e2483]: Explore Manali,
+        - listitem [ref=e2484]: Explore Shimla,
+        - listitem [ref=e2485]: Explore Jaipur,
+        - listitem [ref=e2486]: Explore Srinagar
+      - paragraph [ref=e2487]: About the Site
+      - list [ref=e2488]:
+        - listitem [ref=e2489]: Customer Support,
+        - listitem [ref=e2490]: Payment Security,
+        - listitem [ref=e2491]: Privacy Policy,
+        - listitem [ref=e2492]: Cookie Policy,
+        - listitem [ref=e2493]: User Agreement,
+        - listitem [ref=e2494]: Terms of Service,
+        - listitem [ref=e2495]: Franchise Offices,
+        - listitem [ref=e2496]: Make A Payment,
+        - listitem [ref=e2497]: Work From Home,
+        - listitem [ref=e2498]: Escalation Channel,
+        - listitem [ref=e2499]: Report Security Issues
+      - paragraph [ref=e2500]: Important Links
+      - list [ref=e2501]:
+        - listitem [ref=e2502]: Cheap Flights,
+        - listitem [ref=e2503]: Flight Status,
+        - listitem [ref=e2504]: Kumbh Mela,
+        - listitem [ref=e2505]: Domestic Airlines,
+        - listitem [ref=e2506]: International Airlines,
+        - listitem [ref=e2507]: Indigo,
+        - listitem [ref=e2508]: Spicejet,
+        - listitem [ref=e2509]: Air Asia,
+        - listitem [ref=e2510]: Air India,
+        - listitem [ref=e2511]: Indian Railways,
+        - listitem [ref=e2512]: Trip Ideas,
+        - listitem [ref=e2513]: Beaches,
+        - listitem [ref=e2514]: Honeymoon Destinations,
+        - listitem [ref=e2515]: Romantic Destinations,
+        - listitem [ref=e2516]: Popular Destinations,
+        - listitem [ref=e2517]: Resorts In Udaipur,
+        - listitem [ref=e2518]: Resorts In Munnar,
+        - listitem [ref=e2519]: Villas In Lonavala,
+        - listitem [ref=e2520]: Hotels in Thailand,
+        - listitem [ref=e2521]: Villas In Goa,
+        - listitem [ref=e2522]: Domestic Flight Offers,
+        - listitem [ref=e2523]: International Flight Offers,
+        - listitem [ref=e2524]: UAE Flight Offers,
+        - listitem [ref=e2525]: USA,
+        - listitem [ref=e2526]: UAE,
+        - listitem [ref=e2527]: Saudi Arabia,
+        - listitem [ref=e2528]: UK,
+        - listitem [ref=e2529]: Oman
+      - paragraph [ref=e2530]: Corporate Travel
+      - list [ref=e2531]:
+        - listitem [ref=e2532]: Business Travel,
+        - listitem [ref=e2533]: Corporate Travel,
+        - listitem [ref=e2534]: Corporate Travel Management,
+        - listitem [ref=e2535]: Corporate Travel Solution,
+        - listitem [ref=e2536]: Corporate Hotel Booking,
+        - listitem [ref=e2537]: Corporate Flight Booking,
+        - listitem [ref=e2538]: Expense Management,
+        - listitem [ref=e2539]: Corporate Expense Management,
+        - listitem [ref=e2540]: GST on Hotel Rooms,
+        - listitem [ref=e2541]: GST on Flight Tickets,
+        - listitem [ref=e2542]: Business Travel for SME,
+        - listitem [ref=e2543]: GST Invoice for International flights,
+        - listitem [ref=e2544]: GST Invoice for Bus,
+        - listitem [ref=e2545]: GST on Train Tickets,
+        - listitem [ref=e2546]: T&E (Travel & Expense),
+        - listitem [ref=e2547]: myBiz - Best Business Travel Platform,
+        - listitem [ref=e2548]: GST Invoice for Corporate Travel,
+        - listitem [ref=e2549]: myBiz for Small Business,
+        - listitem [ref=e2550]: Free cancellation on International Flights
+      - paragraph [ref=e2551]: Product Offering
+      - list [ref=e2552]:
+        - listitem [ref=e2553]: Flights,
+        - listitem [ref=e2554]: International Flights,
+        - listitem [ref=e2555]: Charter Flights,
+        - listitem [ref=e2556]: Hotels,
+        - listitem [ref=e2557]: International Hotels,
+        - listitem [ref=e2558]: Apply Visa Online,
+        - listitem [ref=e2559]: Homestays and Villas,
+        - listitem [ref=e2560]: Activities,
+        - listitem [ref=e2561]: Holidays In India,
+        - listitem [ref=e2562]: International Holidays,
+        - listitem [ref=e2563]: Book Hotels From UAE,
+        - listitem [ref=e2564]: Book Online Cabs,
+        - listitem [ref=e2565]: Book Bus Tickets,
+        - listitem [ref=e2566]: Book Train Tickets,
+        - listitem [ref=e2567]: Cheap Tickets to India,
+        - listitem [ref=e2568]: Book Flights From US,
+        - listitem [ref=e2569]: Book Flights From UAE,
+        - listitem [ref=e2570]: Trip Planner,
+        - listitem [ref=e2571]: Forex Card,
+        - listitem [ref=e2572]: Buy Foreign Currency,
+        - listitem [ref=e2573]: Travel Insurance,
+        - listitem [ref=e2574]: Travel Insurance Thailand,
+        - listitem [ref=e2575]: Travel Insurance For UAE,
+        - listitem [ref=e2576]: Travel Insurance For Indonesia,
+        - listitem [ref=e2577]: Travel Insurance For Vietnam,
+        - listitem [ref=e2578]: Travel Insurance For Europe,
+        - listitem [ref=e2579]: Travel Insurance For USA,
+        - listitem [ref=e2580]: Travel Insurance for Singapore,
+        - listitem [ref=e2581]: Travel Insurance for Malaysia,
+        - listitem [ref=e2582]: Travel Insurance for Sri Lanka,
+        - listitem [ref=e2583]: Travel Insurance for United Kingdom,
+        - listitem [ref=e2584]: Travel Insurance for Canada,
+        - listitem [ref=e2585]: Gift Cards,
+        - listitem [ref=e2586]: Gift,
+        - listitem [ref=e2587]: Wedding Gift,
+        - listitem [ref=e2588]: Anniversary Gift,
+        - listitem [ref=e2589]: Birthday Gift,
+        - listitem [ref=e2590]: Diwali Gift,
+        - listitem [ref=e2591]: Valentines Gift,
+        - listitem [ref=e2592]: Farewell Gift,
+        - listitem [ref=e2593]: Christmas Gift,
+        - listitem [ref=e2594]: New Year Gift,
+        - listitem [ref=e2595]: Trip Ideas,
+        - listitem [ref=e2596]: Travel Blog,
+        - listitem [ref=e2597]: PNR Status,
+        - listitem [ref=e2598]: MakeMyTrip Advertising Solutions,
+        - listitem [ref=e2599]: One Way Cab,
+        - listitem [ref=e2600]: Travel Credit Card
+      - paragraph [ref=e2601]: Top Hotels in India
+      - list [ref=e2602]:
+        - listitem [ref=e2603]: Fairmont Jaipur,
+        - listitem [ref=e2604]: St Regis Goa,
+        - listitem [ref=e2605]: Six Senses Fort Barwara,
+        - listitem [ref=e2606]: W Goa,
+        - listitem [ref=e2607]: Grand Hyatt Goa,
+        - listitem [ref=e2608]: Shangri-La Bangalore,
+        - listitem [ref=e2609]: The St Regis Mumbai,
+        - listitem [ref=e2610]: Taj Rishikesh,
+        - listitem [ref=e2611]: Grand Hyatt Mumbai,
+        - listitem [ref=e2612]: Le Meridien Delhi,
+        - listitem [ref=e2613]: Rambagh Palace Jaipur,
+        - listitem [ref=e2614]: Leela Palace Chennai,
+        - listitem [ref=e2615]: The Leela Palace Udaipur,
+        - listitem [ref=e2616]: Taj Lake Palace Udaipur,
+        - listitem [ref=e2617]: Jw Marriott Chandigarh,
+        - listitem [ref=e2618]: Alila Diwa Goa,
+        - listitem [ref=e2619]: Le Meridien Goa,
+        - listitem [ref=e2620]: Taj Lands End Mumbai,
+        - listitem [ref=e2621]: Itc Grand Chola Chennai,
+        - listitem [ref=e2622]: Itc Maratha Mumbai,
+        - listitem [ref=e2623]: Oberoi Udaivilas,
+        - listitem [ref=e2624]: Jai Mahal Palace Jaipur,
+        - listitem [ref=e2625]: Taj Mahal Tower Mumbai,
+        - listitem [ref=e2626]: Marriott Suites Pune,
+        - listitem [ref=e2627]: Park Hyatt Chennai,
+        - listitem [ref=e2628]: The Leela Palace Jaipur,
+        - listitem [ref=e2629]: Jw Marriott Mumbai Sahar,
+        - listitem [ref=e2630]: Jw Marriott Mumbai Juhu,
+        - listitem [ref=e2631]: The Ritz Carlton Bengaluru,
+        - listitem [ref=e2632]: The Oberoi New Delhi,
+        - listitem [ref=e2633]: Taj Resort & Convention Centre Goa,
+        - listitem [ref=e2634]: Taj Bengal Kolkata,
+        - listitem [ref=e2635]: Taj Coromandel Chennai,
+        - listitem [ref=e2636]: The Oberoi Gurgaon,
+        - listitem [ref=e2637]: The Westin Goa,
+        - listitem [ref=e2638]: Jw Marriott Hotel Pune,
+        - listitem [ref=e2639]: The Leela Palace New Delhi,
+        - listitem [ref=e2640]: Taj West End Bengaluru,
+        - listitem [ref=e2641]: The Taj Mahal Palace Mumbai,
+        - listitem [ref=e2642]: Best Hotels in India
+      - paragraph [ref=e2643]: Top International hotels
+      - list [ref=e2644]:
+        - listitem [ref=e2645]: Adaaran Club Rannalhi,
+        - listitem [ref=e2646]: Marina Bay Sands Singapore,
+        - listitem [ref=e2647]: Coco Bodu Hithi,
+        - listitem [ref=e2648]: Taj Dubai,
+        - listitem [ref=e2649]: Atlantis Hotel Dubai,
+        - listitem [ref=e2650]: Amari Phuket,
+        - listitem [ref=e2651]: Jw Marriott Dubai,
+        - listitem [ref=e2652]: Armani Hotel Dubai,
+        - listitem [ref=e2653]: Grand Hyatt Dubai,
+        - listitem [ref=e2654]: Saii Lagoon Maldives,
+        - listitem [ref=e2655]: Gevora Hotel Dubai,
+        - listitem [ref=e2656]: Hyatt Regency Dubai,
+        - listitem [ref=e2657]: Pan Pacific Singapore,
+        - listitem [ref=e2658]: The Palm Dubai,
+        - listitem [ref=e2659]: Caesars Palace,
+        - listitem [ref=e2660]: Baiyoke Sky Hotel,
+        - listitem [ref=e2661]: Centara Pattaya Hotel,
+        - listitem [ref=e2662]: Embudu Village,
+        - listitem [ref=e2663]: Orchard Hotel Singapore,
+        - listitem [ref=e2664]: Reethi Beach Resort,
+        - listitem [ref=e2665]: Ambassador Hotel Bangkok,
+        - listitem [ref=e2666]: Dusit Thani Pattaya,
+        - listitem [ref=e2667]: Shangri La Singapore,
+        - listitem [ref=e2668]: Sunbeam Hotel Pattaya,
+        - listitem [ref=e2669]: Taj Samudra Colombo,
+        - listitem [ref=e2670]: Bangkok Palace Hotel,
+        - listitem [ref=e2671]: Hilton Pattaya,
+        - listitem [ref=e2672]: Novotel Phuket Resort,
+        - listitem [ref=e2673]: Taj Exotica Resort Maldives,
+        - listitem [ref=e2674]: Village Hotel Bugis,
+        - listitem [ref=e2675]: Avani Atrium Bangkok,
+        - listitem [ref=e2676]: The Plaza New York,
+        - listitem [ref=e2677]: Village Hotel Albert Court,
+        - listitem [ref=e2678]: Amari Pattaya
+      - paragraph [ref=e2679]: Visa Offerings
+      - list [ref=e2680]:
+        - listitem [ref=e2681]: Australia Visa,
+        - listitem [ref=e2682]: Austria Visa,
+        - listitem [ref=e2683]: Azerbaijan Visa,
+        - listitem [ref=e2684]: Bangladesh Visa,
+        - listitem [ref=e2685]: Bahrain Visa,
+        - listitem [ref=e2686]: Cambodia Visa,
+        - listitem [ref=e2687]: China Visa,
+        - listitem [ref=e2688]: Czech Republic Visa,
+        - listitem [ref=e2689]: Dubai - UAE Visa,
+        - listitem [ref=e2690]: Egypt Visa,
+        - listitem [ref=e2691]: Finland Visa,
+        - listitem [ref=e2692]: France Visa,
+        - listitem [ref=e2693]: Georgia Visa,
+        - listitem [ref=e2694]: Germany Visa,
+        - listitem [ref=e2695]: Greece Visa,
+        - listitem [ref=e2696]: Hong Kong Visa,
+        - listitem [ref=e2697]: Iceland Visa,
+        - listitem [ref=e2698]: Indonesia Visa,
+        - listitem [ref=e2699]: Ireland Visa,
+        - listitem [ref=e2700]: Italy Visa,
+        - listitem [ref=e2701]: Japan Visa,
+        - listitem [ref=e2702]: Kenya Visa,
+        - listitem [ref=e2703]: Malaysia Visa,
+        - listitem [ref=e2704]: Morocco Visa,
+        - listitem [ref=e2705]: Netherlands Visa,
+        - listitem [ref=e2706]: New Zealand Visa,
+        - listitem [ref=e2707]: Norway Visa,
+        - listitem [ref=e2708]: Portugal Visa,
+        - listitem [ref=e2709]: Qatar Visa,
+        - listitem [ref=e2710]: Russia Visa,
+        - listitem [ref=e2711]: Singapore Visa,
+        - listitem [ref=e2712]: South Africa Visa,
+        - listitem [ref=e2713]: South Korea Visa,
+        - listitem [ref=e2714]: Spain Visa,
+        - listitem [ref=e2715]: Sri Lanka Visa,
+        - listitem [ref=e2716]: Sweden Visa,
+        - listitem [ref=e2717]: Switzerland Visa,
+        - listitem [ref=e2718]: Thailand Visa,
+        - listitem [ref=e2719]: United Kingdom - UK Visa,
+        - listitem [ref=e2720]: Uzbekistan Visa,
+        - listitem [ref=e2721]: Vietnam Visa,
+        - listitem [ref=e2722]: Mongolia Visa,
+        - listitem [ref=e2723]: Zambia Visa
+      - paragraph [ref=e2724]: Book Hotels in India from Top Destinations
+      - list [ref=e2725]:
+        - listitem [ref=e2726]: Hotels in Jaipur,
+        - listitem [ref=e2727]: Hotels in Goa,
+        - listitem [ref=e2728]: Hotels in Delhi,
+        - listitem [ref=e2729]: Hotels in Udaipur,
+        - listitem [ref=e2730]: Hotels in Gurgaon,
+        - listitem [ref=e2731]: Hotels in Mumbai,
+        - listitem [ref=e2732]: Hotels in Bangalore,
+        - listitem [ref=e2733]: Hotels in Rishikesh,
+        - listitem [ref=e2734]: Hotels in Agra,
+        - listitem [ref=e2735]: Hotels in Chennai,
+        - listitem [ref=e2736]: Hotels in Kasauli,
+        - listitem [ref=e2737]: Hotels in Kolkata,
+        - listitem [ref=e2738]: Hotels in Pune,
+        - listitem [ref=e2739]: Hotels in Manali,
+        - listitem [ref=e2740]: Hotels in Lonavala,
+        - listitem [ref=e2741]: Hotels in Shimla,
+        - listitem [ref=e2742]: Hotels in Munnar,
+        - listitem [ref=e2743]: Hotels in Ayodhya,
+        - listitem [ref=e2744]: Hotels in Gulmarg,
+        - listitem [ref=e2745]: Hotels in Leh,
+        - listitem [ref=e2746]: Hotels in Hyderabad
+    - article [ref=e2750]:
+      - generic [ref=e2751]:
+        - heading "Why MakeMyTrip?" [level=2] [ref=e2752]
+        - generic [ref=e2755]: Established in 2000, MakeMyTrip has since positioned itself as one of the leading companies, providing great offers, competitive airfares, exclusive discounts, and a seamless online booking experience to many of its customers. The experience of booking your flight tickets, hotel stay, and holiday package through our desktop site or mobile app can be done with complete ease and no hassles at all. We also deliver amazing offers, such as Instant Discounts, Fare Calendar, MyRewardsProgram, MyWallet, and many more while updating them from time to time to better suit our customers’ evolving needs and demands.
+      - generic [ref=e2756]:
+        - heading "Booking Flights with MakeMyTrip" [level=2] [ref=e2757]
+        - generic [ref=e2760]: At MakeMyTrip, you can find the best of deals and cheap air tickets to any place you want by booking your tickets on our website or app. Being India’s leading website for hotel, flight, and holiday bookings, MakeMyTrip helps you book flight tickets that are affordable and customized to your convenience. With customer satisfaction being our ultimate goal, we also have a 24/7 dedicated helpline to cater to our customer’s queries and concerns. Serving over 5 million happy customers, we at MakeMyTrip are glad to fulfill the dreams of folks who need a quick and easy means to find air tickets. You can get a hold of the cheapest flight of your choice today while also enjoying the other available options for your travel needs with us.
+      - generic [ref=e2761]:
+        - heading "Domestic Flights with MakeMyTrip" [level=2] [ref=e2762]
+        - generic [ref=e2765]: MakeMyTrip is India's leading player for flight bookings. With the cheapest fare guarantee, experience great value at the lowest price. Instant notifications ensure current flight status, instant fare drops, amazing discounts, instant refunds and rebook options, price comparisons and many more interesting features.
+    - generic [ref=e2767]:
+      - generic [ref=e2768]:
+        - link [ref=e2769] [cursor=pointer]:
+          - /url: https://www.instagram.com/makemytrip/
+        - link [ref=e2771] [cursor=pointer]:
+          - /url: https://x.com/makemytrip
+        - link [ref=e2773] [cursor=pointer]:
+          - /url: https://in.linkedin.com/company/makemytrip.com?open=outside
+        - link [ref=e2775] [cursor=pointer]:
+          - /url: https://www.facebook.com/makemytrip/
+      - paragraph [ref=e2778]: © 2025 MAKEMYTRIP PVT. LTD.
+```

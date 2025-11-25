@@ -1,0 +1,12 @@
+Launching Demo Web Shop
+Navigating to Register page
+Filling registration details
+Submitting registration
+Clicking Continue after registration
+Logging out
+Navigating to Login page
+Logging in with registered email
+User logged in successfully.
+Adding first product from homepage to cart
+Selected product: $25 Virtual Gift Card, Price: 25.00
+Navigating to Shopping Cart
